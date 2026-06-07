@@ -320,6 +320,7 @@ Partial Class frmLogin
         Me.Controls.Add(Me.Guna2Panel5)
         Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None
         Me.Name = "frmLogin"
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "frmLogin"
         Me.Guna2ShadowPanel2.ResumeLayout(False)
         Me.Guna2Panel4.ResumeLayout(False)

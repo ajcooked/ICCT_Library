@@ -29,9 +29,9 @@ Public Class frmLogin
                     MsgBox("Welcome back, " & fullName & "!", MsgBoxStyle.Information, "Login Success")
 
 
-                    ' TODO: Open your main dashboard form here once designed!
-                    ' frmDashboard.Show()
-                    ' Me.Hide()
+                    Dim dash As New frmDashboard(fullName)
+                    dash.Show()
+                    Me.Hide()
                 Else
                     MsgBox("Invalid Username or Password. Please try again.", MsgBoxStyle.Critical, "Access Denied")
                 End If
