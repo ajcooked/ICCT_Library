@@ -1,9 +1,9 @@
-<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class frmDashboard
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
-    <System.Diagnostics.DebuggerNonUserCode()> _
+    <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -20,1229 +20,1659 @@ Partial Class frmDashboard
     'NOTE: The following procedure is required by the Windows Form Designer
     'It can be modified using the Windows Form Designer.  
     'Do not modify it using the code editor.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Me.components = New System.ComponentModel.Container()
-        Me.Guna2Elipse1 = New Guna.UI2.WinForms.Guna2Elipse(Me.components)
+        Dim DataGridViewCellStyle37 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle38 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle39 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle40 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle41 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle42 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle43 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle44 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle45 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle46 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle47 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle48 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
         Me.pnlSidebar = New Guna.UI2.WinForms.Guna2Panel()
-        Me.lblAppTitle = New System.Windows.Forms.Label()
-        Me.btnMenuOverview = New Guna.UI2.WinForms.Guna2Button()
-        Me.btnMenuBooks = New Guna.UI2.WinForms.Guna2Button()
-        Me.btnMenuStudents = New Guna.UI2.WinForms.Guna2Button()
-        Me.btnMenuTransactions = New Guna.UI2.WinForms.Guna2Button()
         Me.btnLogout = New Guna.UI2.WinForms.Guna2Button()
+        Me.btnReports = New Guna.UI2.WinForms.Guna2Button()
+        Me.btnReturnBooks = New Guna.UI2.WinForms.Guna2Button()
+        Me.btnBorrowBooks = New Guna.UI2.WinForms.Guna2Button()
+        Me.btnMembers = New Guna.UI2.WinForms.Guna2Button()
+        Me.btnBooks = New Guna.UI2.WinForms.Guna2Button()
+        Me.btnDashboard = New Guna.UI2.WinForms.Guna2Button()
+        Me.lblTitle = New Guna.UI2.WinForms.Guna2HtmlLabel()
         Me.pnlHeader = New Guna.UI2.WinForms.Guna2Panel()
-        Me.lblWelcome = New System.Windows.Forms.Label()
-        Me.ctrlClose = New Guna.UI2.WinForms.Guna2ControlBox()
-        Me.ctrlMinimize = New Guna.UI2.WinForms.Guna2ControlBox()
-        Me.pnlMainContent = New System.Windows.Forms.Panel()
-        Me.pnlOverview = New System.Windows.Forms.Panel()
-        Me.lblOverviewTitle = New System.Windows.Forms.Label()
-        Me.cardBooks = New Guna.UI2.WinForms.Guna2Panel()
-        Me.lblCardBooksTitle = New System.Windows.Forms.Label()
-        Me.lblTotalBooksCount = New System.Windows.Forms.Label()
-        Me.cardStudents = New Guna.UI2.WinForms.Guna2Panel()
-        Me.lblCardStudentsTitle = New System.Windows.Forms.Label()
-        Me.lblTotalStudentsCount = New System.Windows.Forms.Label()
-        Me.cardBorrows = New Guna.UI2.WinForms.Guna2Panel()
-        Me.lblCardBorrowsTitle = New System.Windows.Forms.Label()
-        Me.lblActiveBorrowsCount = New System.Windows.Forms.Label()
-        Me.pnlBooks = New System.Windows.Forms.Panel()
-        Me.lblBooksTitle = New System.Windows.Forms.Label()
-        Me.pnlBooksForm = New System.Windows.Forms.Panel()
-        Me.lblBookISBN = New System.Windows.Forms.Label()
-        Me.txtBookISBN = New Guna.UI2.WinForms.Guna2TextBox()
-        Me.lblBookTitle = New System.Windows.Forms.Label()
-        Me.txtBookTitle = New Guna.UI2.WinForms.Guna2TextBox()
-        Me.lblBookAuthor = New System.Windows.Forms.Label()
-        Me.txtBookAuthor = New Guna.UI2.WinForms.Guna2TextBox()
-        Me.lblBookCategory = New System.Windows.Forms.Label()
-        Me.cmbBookCategory = New System.Windows.Forms.ComboBox()
-        Me.lblBookPublisher = New System.Windows.Forms.Label()
-        Me.txtBookPublisher = New Guna.UI2.WinForms.Guna2TextBox()
-        Me.lblBookYear = New System.Windows.Forms.Label()
-        Me.txtBookYear = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.lblWelcome = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.Guna2HtmlLabel1 = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.pnlBooksCard = New Guna.UI2.WinForms.Guna2Panel()
+        Me.lblTotalBooksCount = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.lblBooksTitle = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.pnlMembers = New Guna.UI2.WinForms.Guna2Panel()
+        Me.Guna2HtmlLabel2 = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.lblTotalMembersCount = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.pnlBorrowedBooks = New Guna.UI2.WinForms.Guna2Panel()
+        Me.Guna2HtmlLabel3 = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.lblBorrowedBooksCount = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.Guna2HtmlLabel4 = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.Guna2Separator1 = New Guna.UI2.WinForms.Guna2Separator()
+        Me.pnlRecentActivity = New Guna.UI2.WinForms.Guna2Panel()
+        Me.dgvRecentActivity = New Guna.UI2.WinForms.Guna2DataGridView()
+        Me.colDate = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colStudentName = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colActivityBookTitle = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colTransactionBarcode = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colAction = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.pnlBooks = New Guna.UI2.WinForms.Guna2Panel()
+        Me.dgvBooks = New Guna.UI2.WinForms.Guna2DataGridView()
+        Me.colBookID = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colTitle = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colCopyright = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colEdition = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colAuthor = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colCourseCode = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colBookBarcode = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colCopies = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colBookStatus = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.Guna2Panel3 = New Guna.UI2.WinForms.Guna2Panel()
+        Me.btnDeleteBook = New Guna.UI2.WinForms.Guna2Button()
+        Me.btnUpdateBook = New Guna.UI2.WinForms.Guna2Button()
+        Me.txtCopies = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.txtBookBarcode = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.txtCourseCode = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.Guna2HtmlLabel7 = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.Guna2HtmlLabel6 = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.Guna2Separator2 = New Guna.UI2.WinForms.Guna2Separator()
         Me.btnAddBook = New Guna.UI2.WinForms.Guna2Button()
-        Me.dgvBooks = New System.Windows.Forms.DataGridView()
-        Me.pnlStudents = New System.Windows.Forms.Panel()
-        Me.lblStudentsTitle = New System.Windows.Forms.Label()
-        Me.pnlStudentsForm = New System.Windows.Forms.Panel()
-        Me.lblStudentNo = New System.Windows.Forms.Label()
-        Me.txtStudentNo = New Guna.UI2.WinForms.Guna2TextBox()
-        Me.lblStudentFirstName = New System.Windows.Forms.Label()
-        Me.txtStudentFirstName = New Guna.UI2.WinForms.Guna2TextBox()
-        Me.lblStudentLastName = New System.Windows.Forms.Label()
-        Me.txtStudentLastName = New Guna.UI2.WinForms.Guna2TextBox()
-        Me.lblStudentEmail = New System.Windows.Forms.Label()
-        Me.txtStudentEmail = New Guna.UI2.WinForms.Guna2TextBox()
-        Me.lblStudentContact = New System.Windows.Forms.Label()
-        Me.txtStudentContact = New Guna.UI2.WinForms.Guna2TextBox()
-        Me.lblStudentCourse = New System.Windows.Forms.Label()
-        Me.txtStudentCourse = New Guna.UI2.WinForms.Guna2TextBox()
-        Me.btnAddStudent = New Guna.UI2.WinForms.Guna2Button()
-        Me.dgvStudents = New System.Windows.Forms.DataGridView()
-        Me.pnlTransactions = New System.Windows.Forms.Panel()
-        Me.lblTransactionsTitle = New System.Windows.Forms.Label()
-        Me.pnlTransactionsForm = New System.Windows.Forms.Panel()
-        Me.lblSelectStudent = New System.Windows.Forms.Label()
-        Me.cmbSelectStudent = New System.Windows.Forms.ComboBox()
-        Me.lblSelectBookCopy = New System.Windows.Forms.Label()
-        Me.cmbSelectBookCopy = New System.Windows.Forms.ComboBox()
-        Me.lblDueDate = New System.Windows.Forms.Label()
+        Me.txtAuthor = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.txtEdition = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.txtCopyright = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.txtBookTitle = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.Guna2HtmlLabel5 = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.Guna2Separator3 = New Guna.UI2.WinForms.Guna2Separator()
+        Me.pnlMembersPage = New Guna.UI2.WinForms.Guna2Panel()
+        Me.dgvMembers = New Guna.UI2.WinForms.Guna2DataGridView()
+        Me.colMemberStudentID = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colMemberName = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colMemberCourse = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colMemberYear = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colMemberContact = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.Guna2Panel2 = New Guna.UI2.WinForms.Guna2Panel()
+        Me.btnDeleteMember = New Guna.UI2.WinForms.Guna2Button()
+        Me.btnUpdateMember = New Guna.UI2.WinForms.Guna2Button()
+        Me.txtContactNo = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.Guna2HtmlLabel8 = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.Guna2HtmlLabel9 = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.Guna2Separator4 = New Guna.UI2.WinForms.Guna2Separator()
+        Me.btnAddMember = New Guna.UI2.WinForms.Guna2Button()
+        Me.txtYearLevel = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.txtCourse = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.txtFullName = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.txtStudentID = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.Guna2HtmlLabel10 = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.pnlBorrowBooksPage = New Guna.UI2.WinForms.Guna2Panel()
+        Me.dgvBorrowBooks = New Guna.UI2.WinForms.Guna2DataGridView()
+        Me.colBorrowStudentID = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colBorrowStudentName = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colBorrowBookTitle = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colBorrowBarcode = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colBorrowDate = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colBorrowDueDate = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.colBorrowStatus = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.Guna2Panel4 = New Guna.UI2.WinForms.Guna2Panel()
+        Me.Guna2HtmlLabel11 = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.Guna2HtmlLabel12 = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.Guna2Separator5 = New Guna.UI2.WinForms.Guna2Separator()
+        Me.btnBorrowBook = New Guna.UI2.WinForms.Guna2Button()
+        Me.txtBorrowBarcode = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.txtBorrowStudentID = New Guna.UI2.WinForms.Guna2TextBox()
+        Me.Guna2HtmlLabel13 = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.dtpBorrowDate = New Guna.UI2.WinForms.Guna2DateTimePicker()
         Me.dtpDueDate = New Guna.UI2.WinForms.Guna2DateTimePicker()
-        Me.btnIssueBook = New Guna.UI2.WinForms.Guna2Button()
-        Me.btnReturnBook = New Guna.UI2.WinForms.Guna2Button()
-        Me.lblTransGridHeader = New System.Windows.Forms.Label()
-        Me.dgvTransactions = New System.Windows.Forms.DataGridView()
-        Me.Guna2AnimateWindow1 = New Guna.UI2.WinForms.Guna2AnimateWindow(Me.components)
-        Me.Guna2DragControl1 = New Guna.UI2.WinForms.Guna2DragControl(Me.components)
+        Me.lblBorrowDate = New Guna.UI2.WinForms.Guna2HtmlLabel()
+        Me.lblDueDate = New Guna.UI2.WinForms.Guna2HtmlLabel()
         Me.pnlSidebar.SuspendLayout()
         Me.pnlHeader.SuspendLayout()
-        Me.pnlMainContent.SuspendLayout()
-        Me.pnlOverview.SuspendLayout()
-        Me.cardBooks.SuspendLayout()
-        Me.cardStudents.SuspendLayout()
-        Me.cardBorrows.SuspendLayout()
+        Me.pnlBooksCard.SuspendLayout()
+        Me.pnlMembers.SuspendLayout()
+        Me.pnlBorrowedBooks.SuspendLayout()
+        Me.pnlRecentActivity.SuspendLayout()
+        CType(Me.dgvRecentActivity, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.pnlBooks.SuspendLayout()
-        Me.pnlBooksForm.SuspendLayout()
         CType(Me.dgvBooks, System.ComponentModel.ISupportInitialize).BeginInit()
-        Me.pnlStudents.SuspendLayout()
-        Me.pnlStudentsForm.SuspendLayout()
-        CType(Me.dgvStudents, System.ComponentModel.ISupportInitialize).BeginInit()
-        Me.pnlTransactions.SuspendLayout()
-        Me.pnlTransactionsForm.SuspendLayout()
-        CType(Me.dgvTransactions, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.pnlMembersPage.SuspendLayout()
+        CType(Me.dgvMembers, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.pnlBorrowBooksPage.SuspendLayout()
+        CType(Me.dgvBorrowBooks, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
-        '
-        'Guna2Elipse1
-        '
-        Me.Guna2Elipse1.BorderRadius = 15
-        Me.Guna2Elipse1.TargetControl = Me
         '
         'pnlSidebar
         '
-        Me.pnlSidebar.BackColor = System.Drawing.Color.FromArgb(CType(CType(27, Byte), Integer), CType(CType(58, Byte), Integer), CType(CType(160, Byte), Integer))
-        Me.pnlSidebar.Controls.Add(Me.lblAppTitle)
-        Me.pnlSidebar.Controls.Add(Me.btnMenuOverview)
-        Me.pnlSidebar.Controls.Add(Me.btnMenuBooks)
-        Me.pnlSidebar.Controls.Add(Me.btnMenuStudents)
-        Me.pnlSidebar.Controls.Add(Me.btnMenuTransactions)
         Me.pnlSidebar.Controls.Add(Me.btnLogout)
+        Me.pnlSidebar.Controls.Add(Me.btnReports)
+        Me.pnlSidebar.Controls.Add(Me.btnReturnBooks)
+        Me.pnlSidebar.Controls.Add(Me.btnBorrowBooks)
+        Me.pnlSidebar.Controls.Add(Me.btnMembers)
+        Me.pnlSidebar.Controls.Add(Me.btnBooks)
+        Me.pnlSidebar.Controls.Add(Me.btnDashboard)
+        Me.pnlSidebar.Controls.Add(Me.lblTitle)
         Me.pnlSidebar.Dock = System.Windows.Forms.DockStyle.Left
+        Me.pnlSidebar.FillColor = System.Drawing.Color.FromArgb(CType(CType(15, Byte), Integer), CType(CType(23, Byte), Integer), CType(CType(42, Byte), Integer))
         Me.pnlSidebar.Location = New System.Drawing.Point(0, 0)
+        Me.pnlSidebar.Margin = New System.Windows.Forms.Padding(4)
         Me.pnlSidebar.Name = "pnlSidebar"
-        Me.pnlSidebar.ShadowDecoration.Parent = Me.pnlSidebar
-        Me.pnlSidebar.Size = New System.Drawing.Size(220, 700)
+        Me.pnlSidebar.Size = New System.Drawing.Size(327, 881)
         Me.pnlSidebar.TabIndex = 0
-        '
-        'lblAppTitle
-        '
-        Me.lblAppTitle.AutoSize = True
-        Me.lblAppTitle.Font = New System.Drawing.Font("Segoe UI", 16.0!, System.Drawing.FontStyle.Bold)
-        Me.lblAppTitle.ForeColor = System.Drawing.Color.White
-        Me.lblAppTitle.Location = New System.Drawing.Point(12, 25)
-        Me.lblAppTitle.Name = "lblAppTitle"
-        Me.lblAppTitle.Size = New System.Drawing.Size(190, 30)
-        Me.lblAppTitle.TabIndex = 0
-        Me.lblAppTitle.Text = "ICCT Library LMS"
-        '
-        'btnMenuOverview
-        '
-        Me.btnMenuOverview.BorderRadius = 5
-        Me.btnMenuOverview.ButtonMode = Guna.UI2.WinForms.Enums.ButtonMode.RadioButton
-        Me.btnMenuOverview.Checked = True
-        Me.btnMenuOverview.CheckedState.FillColor = System.Drawing.Color.FromArgb(CType(CType(8, Byte), Integer), CType(CType(102, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.btnMenuOverview.CheckedState.ForeColor = System.Drawing.Color.White
-        Me.btnMenuOverview.CheckedState.Parent = Me.btnMenuOverview
-        Me.btnMenuOverview.CustomImages.Parent = Me.btnMenuOverview
-        Me.btnMenuOverview.FillColor = System.Drawing.Color.Transparent
-        Me.btnMenuOverview.Font = New System.Drawing.Font("Segoe UI", 11.0!, System.Drawing.FontStyle.Bold)
-        Me.btnMenuOverview.ForeColor = System.Drawing.Color.LightGray
-        Me.btnMenuOverview.HoverState.FillColor = System.Drawing.Color.FromArgb(CType(CType(40, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(180, Byte), Integer))
-        Me.btnMenuOverview.HoverState.Parent = Me.btnMenuOverview
-        Me.btnMenuOverview.Location = New System.Drawing.Point(10, 110)
-        Me.btnMenuOverview.Name = "btnMenuOverview"
-        Me.btnMenuOverview.ShadowDecoration.Parent = Me.btnMenuOverview
-        Me.btnMenuOverview.Size = New System.Drawing.Size(200, 45)
-        Me.btnMenuOverview.TabIndex = 1
-        Me.btnMenuOverview.Text = "Dashboard"
-        Me.btnMenuOverview.TextAlign = System.Windows.Forms.HorizontalAlignment.Left
-        '
-        'btnMenuBooks
-        '
-        Me.btnMenuBooks.BorderRadius = 5
-        Me.btnMenuBooks.ButtonMode = Guna.UI2.WinForms.Enums.ButtonMode.RadioButton
-        Me.btnMenuBooks.CheckedState.FillColor = System.Drawing.Color.FromArgb(CType(CType(8, Byte), Integer), CType(CType(102, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.btnMenuBooks.CheckedState.ForeColor = System.Drawing.Color.White
-        Me.btnMenuBooks.CheckedState.Parent = Me.btnMenuBooks
-        Me.btnMenuBooks.CustomImages.Parent = Me.btnMenuBooks
-        Me.btnMenuBooks.FillColor = System.Drawing.Color.Transparent
-        Me.btnMenuBooks.Font = New System.Drawing.Font("Segoe UI", 11.0!, System.Drawing.FontStyle.Bold)
-        Me.btnMenuBooks.ForeColor = System.Drawing.Color.LightGray
-        Me.btnMenuBooks.HoverState.FillColor = System.Drawing.Color.FromArgb(CType(CType(40, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(180, Byte), Integer))
-        Me.btnMenuBooks.HoverState.Parent = Me.btnMenuBooks
-        Me.btnMenuBooks.Location = New System.Drawing.Point(10, 170)
-        Me.btnMenuBooks.Name = "btnMenuBooks"
-        Me.btnMenuBooks.ShadowDecoration.Parent = Me.btnMenuBooks
-        Me.btnMenuBooks.Size = New System.Drawing.Size(200, 45)
-        Me.btnMenuBooks.TabIndex = 2
-        Me.btnMenuBooks.Text = "Books Catalog"
-        Me.btnMenuBooks.TextAlign = System.Windows.Forms.HorizontalAlignment.Left
-        '
-        'btnMenuStudents
-        '
-        Me.btnMenuStudents.BorderRadius = 5
-        Me.btnMenuStudents.ButtonMode = Guna.UI2.WinForms.Enums.ButtonMode.RadioButton
-        Me.btnMenuStudents.CheckedState.FillColor = System.Drawing.Color.FromArgb(CType(CType(8, Byte), Integer), CType(CType(102, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.btnMenuStudents.CheckedState.ForeColor = System.Drawing.Color.White
-        Me.btnMenuStudents.CheckedState.Parent = Me.btnMenuStudents
-        Me.btnMenuStudents.CustomImages.Parent = Me.btnMenuStudents
-        Me.btnMenuStudents.FillColor = System.Drawing.Color.Transparent
-        Me.btnMenuStudents.Font = New System.Drawing.Font("Segoe UI", 11.0!, System.Drawing.FontStyle.Bold)
-        Me.btnMenuStudents.ForeColor = System.Drawing.Color.LightGray
-        Me.btnMenuStudents.HoverState.FillColor = System.Drawing.Color.FromArgb(CType(CType(40, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(180, Byte), Integer))
-        Me.btnMenuStudents.HoverState.Parent = Me.btnMenuStudents
-        Me.btnMenuStudents.Location = New System.Drawing.Point(10, 230)
-        Me.btnMenuStudents.Name = "btnMenuStudents"
-        Me.btnMenuStudents.ShadowDecoration.Parent = Me.btnMenuStudents
-        Me.btnMenuStudents.Size = New System.Drawing.Size(200, 45)
-        Me.btnMenuStudents.TabIndex = 3
-        Me.btnMenuStudents.Text = "Students List"
-        Me.btnMenuStudents.TextAlign = System.Windows.Forms.HorizontalAlignment.Left
-        '
-        'btnMenuTransactions
-        '
-        Me.btnMenuTransactions.BorderRadius = 5
-        Me.btnMenuTransactions.ButtonMode = Guna.UI2.WinForms.Enums.ButtonMode.RadioButton
-        Me.btnMenuTransactions.CheckedState.FillColor = System.Drawing.Color.FromArgb(CType(CType(8, Byte), Integer), CType(CType(102, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.btnMenuTransactions.CheckedState.ForeColor = System.Drawing.Color.White
-        Me.btnMenuTransactions.CheckedState.Parent = Me.btnMenuTransactions
-        Me.btnMenuTransactions.CustomImages.Parent = Me.btnMenuTransactions
-        Me.btnMenuTransactions.FillColor = System.Drawing.Color.Transparent
-        Me.btnMenuTransactions.Font = New System.Drawing.Font("Segoe UI", 11.0!, System.Drawing.FontStyle.Bold)
-        Me.btnMenuTransactions.ForeColor = System.Drawing.Color.LightGray
-        Me.btnMenuTransactions.HoverState.FillColor = System.Drawing.Color.FromArgb(CType(CType(40, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(180, Byte), Integer))
-        Me.btnMenuTransactions.HoverState.Parent = Me.btnMenuTransactions
-        Me.btnMenuTransactions.Location = New System.Drawing.Point(10, 290)
-        Me.btnMenuTransactions.Name = "btnMenuTransactions"
-        Me.btnMenuTransactions.ShadowDecoration.Parent = Me.btnMenuTransactions
-        Me.btnMenuTransactions.Size = New System.Drawing.Size(200, 45)
-        Me.btnMenuTransactions.TabIndex = 4
-        Me.btnMenuTransactions.Text = "Borrow / Return"
-        Me.btnMenuTransactions.TextAlign = System.Windows.Forms.HorizontalAlignment.Left
         '
         'btnLogout
         '
-        Me.btnLogout.BorderRadius = 5
-        Me.btnLogout.CheckedState.Parent = Me.btnLogout
-        Me.btnLogout.CustomImages.Parent = Me.btnLogout
-        Me.btnLogout.FillColor = System.Drawing.Color.Transparent
-        Me.btnLogout.Font = New System.Drawing.Font("Segoe UI", 11.0!, System.Drawing.FontStyle.Bold)
-        Me.btnLogout.ForeColor = System.Drawing.Color.FromArgb(CType(CType(251, Byte), Integer), CType(CType(30, Byte), Integer), CType(CType(8, Byte), Integer))
-        Me.btnLogout.HoverState.FillColor = System.Drawing.Color.FromArgb(CType(CType(50, Byte), Integer), CType(CType(20, Byte), Integer), CType(CType(20, Byte), Integer))
-        Me.btnLogout.HoverState.Parent = Me.btnLogout
-        Me.btnLogout.Location = New System.Drawing.Point(10, 630)
+        Me.btnLogout.BorderRadius = 8
+        Me.btnLogout.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.btnLogout.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.btnLogout.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.btnLogout.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.btnLogout.FillColor = System.Drawing.Color.FromArgb(CType(CType(15, Byte), Integer), CType(CType(23, Byte), Integer), CType(CType(42, Byte), Integer))
+        Me.btnLogout.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnLogout.ForeColor = System.Drawing.Color.OrangeRed
+        Me.btnLogout.Location = New System.Drawing.Point(39, 620)
+        Me.btnLogout.Margin = New System.Windows.Forms.Padding(4)
         Me.btnLogout.Name = "btnLogout"
-        Me.btnLogout.ShadowDecoration.Parent = Me.btnLogout
-        Me.btnLogout.Size = New System.Drawing.Size(200, 45)
-        Me.btnLogout.TabIndex = 5
-        Me.btnLogout.Text = "Logout"
-        Me.btnLogout.TextAlign = System.Windows.Forms.HorizontalAlignment.Left
+        Me.btnLogout.Size = New System.Drawing.Size(240, 59)
+        Me.btnLogout.TabIndex = 7
+        Me.btnLogout.Text = "Logout "
+        '
+        'btnReports
+        '
+        Me.btnReports.BorderRadius = 8
+        Me.btnReports.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.btnReports.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.btnReports.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.btnReports.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.btnReports.FillColor = System.Drawing.Color.FromArgb(CType(CType(15, Byte), Integer), CType(CType(23, Byte), Integer), CType(CType(42, Byte), Integer))
+        Me.btnReports.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnReports.ForeColor = System.Drawing.Color.White
+        Me.btnReports.Location = New System.Drawing.Point(39, 472)
+        Me.btnReports.Margin = New System.Windows.Forms.Padding(4)
+        Me.btnReports.Name = "btnReports"
+        Me.btnReports.Size = New System.Drawing.Size(240, 62)
+        Me.btnReports.TabIndex = 6
+        Me.btnReports.Text = "Reports "
+        '
+        'btnReturnBooks
+        '
+        Me.btnReturnBooks.BorderRadius = 8
+        Me.btnReturnBooks.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.btnReturnBooks.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.btnReturnBooks.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.btnReturnBooks.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.btnReturnBooks.FillColor = System.Drawing.Color.FromArgb(CType(CType(15, Byte), Integer), CType(CType(23, Byte), Integer), CType(CType(42, Byte), Integer))
+        Me.btnReturnBooks.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnReturnBooks.ForeColor = System.Drawing.Color.White
+        Me.btnReturnBooks.Location = New System.Drawing.Point(39, 419)
+        Me.btnReturnBooks.Margin = New System.Windows.Forms.Padding(4)
+        Me.btnReturnBooks.Name = "btnReturnBooks"
+        Me.btnReturnBooks.Size = New System.Drawing.Size(240, 59)
+        Me.btnReturnBooks.TabIndex = 5
+        Me.btnReturnBooks.Text = "Return Books "
+        '
+        'btnBorrowBooks
+        '
+        Me.btnBorrowBooks.BorderRadius = 8
+        Me.btnBorrowBooks.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.btnBorrowBooks.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.btnBorrowBooks.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.btnBorrowBooks.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.btnBorrowBooks.FillColor = System.Drawing.Color.FromArgb(CType(CType(15, Byte), Integer), CType(CType(23, Byte), Integer), CType(CType(42, Byte), Integer))
+        Me.btnBorrowBooks.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnBorrowBooks.ForeColor = System.Drawing.Color.White
+        Me.btnBorrowBooks.Location = New System.Drawing.Point(39, 369)
+        Me.btnBorrowBooks.Margin = New System.Windows.Forms.Padding(4)
+        Me.btnBorrowBooks.Name = "btnBorrowBooks"
+        Me.btnBorrowBooks.Size = New System.Drawing.Size(240, 54)
+        Me.btnBorrowBooks.TabIndex = 4
+        Me.btnBorrowBooks.Text = "Borrow Books"
+        '
+        'btnMembers
+        '
+        Me.btnMembers.BorderRadius = 8
+        Me.btnMembers.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.btnMembers.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.btnMembers.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.btnMembers.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.btnMembers.FillColor = System.Drawing.Color.FromArgb(CType(CType(15, Byte), Integer), CType(CType(23, Byte), Integer), CType(CType(42, Byte), Integer))
+        Me.btnMembers.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnMembers.ForeColor = System.Drawing.Color.White
+        Me.btnMembers.Location = New System.Drawing.Point(39, 313)
+        Me.btnMembers.Margin = New System.Windows.Forms.Padding(4)
+        Me.btnMembers.Name = "btnMembers"
+        Me.btnMembers.Size = New System.Drawing.Size(240, 62)
+        Me.btnMembers.TabIndex = 3
+        Me.btnMembers.Text = "Members "
+        '
+        'btnBooks
+        '
+        Me.btnBooks.BorderRadius = 8
+        Me.btnBooks.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.btnBooks.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.btnBooks.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.btnBooks.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.btnBooks.FillColor = System.Drawing.Color.FromArgb(CType(CType(15, Byte), Integer), CType(CType(23, Byte), Integer), CType(CType(42, Byte), Integer))
+        Me.btnBooks.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnBooks.ForeColor = System.Drawing.Color.White
+        Me.btnBooks.Location = New System.Drawing.Point(39, 255)
+        Me.btnBooks.Margin = New System.Windows.Forms.Padding(4)
+        Me.btnBooks.Name = "btnBooks"
+        Me.btnBooks.Size = New System.Drawing.Size(240, 62)
+        Me.btnBooks.TabIndex = 2
+        Me.btnBooks.Text = "Books"
+        '
+        'btnDashboard
+        '
+        Me.btnDashboard.BorderRadius = 10
+        Me.btnDashboard.ButtonMode = Guna.UI2.WinForms.Enums.ButtonMode.RadioButton
+        Me.btnDashboard.Checked = True
+        Me.btnDashboard.CheckedState.CustomBorderColor = System.Drawing.Color.Transparent
+        Me.btnDashboard.CheckedState.FillColor = System.Drawing.Color.FromArgb(CType(CType(37, Byte), Integer), CType(CType(99, Byte), Integer), CType(CType(235, Byte), Integer))
+        Me.btnDashboard.CustomBorderColor = System.Drawing.Color.Transparent
+        Me.btnDashboard.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.btnDashboard.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.btnDashboard.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.btnDashboard.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.btnDashboard.FillColor = System.Drawing.Color.FromArgb(CType(CType(15, Byte), Integer), CType(CType(23, Byte), Integer), CType(CType(42, Byte), Integer))
+        Me.btnDashboard.FocusedColor = System.Drawing.Color.Transparent
+        Me.btnDashboard.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnDashboard.ForeColor = System.Drawing.Color.White
+        Me.btnDashboard.HoverState.BorderColor = System.Drawing.Color.Transparent
+        Me.btnDashboard.HoverState.CustomBorderColor = System.Drawing.Color.Transparent
+        Me.btnDashboard.HoverState.FillColor = System.Drawing.Color.FromArgb(CType(CType(30, Byte), Integer), CType(CType(64, Byte), Integer), CType(CType(175, Byte), Integer))
+        Me.btnDashboard.Location = New System.Drawing.Point(39, 199)
+        Me.btnDashboard.Margin = New System.Windows.Forms.Padding(4)
+        Me.btnDashboard.Name = "btnDashboard"
+        Me.btnDashboard.Size = New System.Drawing.Size(240, 60)
+        Me.btnDashboard.TabIndex = 1
+        Me.btnDashboard.Tag = ""
+        Me.btnDashboard.Text = "Dashboard"
+        '
+        'lblTitle
+        '
+        Me.lblTitle.BackColor = System.Drawing.Color.Transparent
+        Me.lblTitle.Font = New System.Drawing.Font("Segoe UI", 21.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblTitle.ForeColor = System.Drawing.Color.White
+        Me.lblTitle.Location = New System.Drawing.Point(39, 4)
+        Me.lblTitle.Margin = New System.Windows.Forms.Padding(4)
+        Me.lblTitle.Name = "lblTitle"
+        Me.lblTitle.Size = New System.Drawing.Size(187, 162)
+        Me.lblTitle.TabIndex = 1
+        Me.lblTitle.Text = "ICCT<br>Library<br>Management<br>System"
         '
         'pnlHeader
         '
-        Me.pnlHeader.BackColor = System.Drawing.Color.White
         Me.pnlHeader.Controls.Add(Me.lblWelcome)
-        Me.pnlHeader.Controls.Add(Me.ctrlClose)
-        Me.pnlHeader.Controls.Add(Me.ctrlMinimize)
         Me.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top
-        Me.pnlHeader.Location = New System.Drawing.Point(220, 0)
+        Me.pnlHeader.FillColor = System.Drawing.Color.White
+        Me.pnlHeader.Location = New System.Drawing.Point(327, 0)
         Me.pnlHeader.Name = "pnlHeader"
-        Me.pnlHeader.ShadowDecoration.Parent = Me.pnlHeader
-        Me.pnlHeader.Size = New System.Drawing.Size(980, 60)
+        Me.pnlHeader.Size = New System.Drawing.Size(1273, 76)
         Me.pnlHeader.TabIndex = 1
         '
         'lblWelcome
         '
-        Me.lblWelcome.AutoSize = True
-        Me.lblWelcome.Font = New System.Drawing.Font("Segoe UI Semibold", 12.0!, System.Drawing.FontStyle.Bold)
-        Me.lblWelcome.ForeColor = System.Drawing.Color.FromArgb(CType(CType(50, Byte), Integer), CType(CType(50, Byte), Integer), CType(CType(50, Byte), Integer))
-        Me.lblWelcome.Location = New System.Drawing.Point(20, 20)
+        Me.lblWelcome.BackColor = System.Drawing.Color.Transparent
+        Me.lblWelcome.Font = New System.Drawing.Font("Segoe UI", 14.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblWelcome.ForeColor = System.Drawing.Color.FromArgb(CType(CType(15, Byte), Integer), CType(CType(23, Byte), Integer), CType(CType(42, Byte), Integer))
+        Me.lblWelcome.Location = New System.Drawing.Point(94, 28)
         Me.lblWelcome.Name = "lblWelcome"
-        Me.lblWelcome.Size = New System.Drawing.Size(188, 21)
-        Me.lblWelcome.TabIndex = 0
+        Me.lblWelcome.Size = New System.Drawing.Size(219, 27)
+        Me.lblWelcome.TabIndex = 2
         Me.lblWelcome.Text = "Welcome, Administrator"
         '
-        'ctrlClose
+        'Guna2HtmlLabel1
         '
-        Me.ctrlClose.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.ctrlClose.Animated = True
-        Me.ctrlClose.FillColor = System.Drawing.Color.White
-        Me.ctrlClose.HoverState.FillColor = System.Drawing.Color.Red
-        Me.ctrlClose.HoverState.IconColor = System.Drawing.Color.White
-        Me.ctrlClose.HoverState.Parent = Me.ctrlClose
-        Me.ctrlClose.IconColor = System.Drawing.Color.Gray
-        Me.ctrlClose.Location = New System.Drawing.Point(935, 10)
-        Me.ctrlClose.Name = "ctrlClose"
-        Me.ctrlClose.ShadowDecoration.Parent = Me.ctrlClose
-        Me.ctrlClose.Size = New System.Drawing.Size(35, 30)
-        Me.ctrlClose.TabIndex = 2
+        Me.Guna2HtmlLabel1.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2HtmlLabel1.Font = New System.Drawing.Font("Segoe UI", 18.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Guna2HtmlLabel1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(15, Byte), Integer), CType(CType(23, Byte), Integer), CType(CType(42, Byte), Integer))
+        Me.Guna2HtmlLabel1.Location = New System.Drawing.Point(421, 96)
+        Me.Guna2HtmlLabel1.Name = "Guna2HtmlLabel1"
+        Me.Guna2HtmlLabel1.Size = New System.Drawing.Size(153, 34)
+        Me.Guna2HtmlLabel1.TabIndex = 2
+        Me.Guna2HtmlLabel1.Text = "DASHBOARD"
         '
-        'ctrlMinimize
+        'pnlBooksCard
         '
-        Me.ctrlMinimize.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.ctrlMinimize.Animated = True
-        Me.ctrlMinimize.ControlBoxType = Guna.UI2.WinForms.Enums.ControlBoxType.MinimizeBox
-        Me.ctrlMinimize.FillColor = System.Drawing.Color.White
-        Me.ctrlMinimize.HoverState.Parent = Me.ctrlMinimize
-        Me.ctrlMinimize.IconColor = System.Drawing.Color.Gray
-        Me.ctrlMinimize.Location = New System.Drawing.Point(895, 10)
-        Me.ctrlMinimize.Name = "ctrlMinimize"
-        Me.ctrlMinimize.ShadowDecoration.Parent = Me.ctrlMinimize
-        Me.ctrlMinimize.Size = New System.Drawing.Size(35, 30)
-        Me.ctrlMinimize.TabIndex = 1
-        '
-        'pnlMainContent
-        '
-        Me.pnlMainContent.BackColor = System.Drawing.Color.FromArgb(CType(CType(245, Byte), Integer), CType(CType(246, Byte), Integer), CType(CType(250, Byte), Integer))
-        Me.pnlMainContent.Controls.Add(Me.pnlOverview)
-        Me.pnlMainContent.Controls.Add(Me.pnlBooks)
-        Me.pnlMainContent.Controls.Add(Me.pnlStudents)
-        Me.pnlMainContent.Controls.Add(Me.pnlTransactions)
-        Me.pnlMainContent.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.pnlMainContent.Location = New System.Drawing.Point(220, 60)
-        Me.pnlMainContent.Name = "pnlMainContent"
-        Me.pnlMainContent.Size = New System.Drawing.Size(980, 640)
-        Me.pnlMainContent.TabIndex = 2
-        '
-        'pnlOverview
-        '
-        Me.pnlOverview.Controls.Add(Me.lblOverviewTitle)
-        Me.pnlOverview.Controls.Add(Me.cardBooks)
-        Me.pnlOverview.Controls.Add(Me.cardStudents)
-        Me.pnlOverview.Controls.Add(Me.cardBorrows)
-        Me.pnlOverview.Location = New System.Drawing.Point(6, 6)
-        Me.pnlOverview.Name = "pnlOverview"
-        Me.pnlOverview.Size = New System.Drawing.Size(968, 628)
-        Me.pnlOverview.TabIndex = 0
-        '
-        'lblOverviewTitle
-        '
-        Me.lblOverviewTitle.AutoSize = True
-        Me.lblOverviewTitle.Font = New System.Drawing.Font("Segoe UI", 18.0!, System.Drawing.FontStyle.Bold)
-        Me.lblOverviewTitle.ForeColor = System.Drawing.Color.FromArgb(CType(CType(27, Byte), Integer), CType(CType(58, Byte), Integer), CType(CType(160, Byte), Integer))
-        Me.lblOverviewTitle.Location = New System.Drawing.Point(24, 20)
-        Me.lblOverviewTitle.Name = "lblOverviewTitle"
-        Me.lblOverviewTitle.Size = New System.Drawing.Size(252, 32)
-        Me.lblOverviewTitle.TabIndex = 0
-        Me.lblOverviewTitle.Text = "Dashboard Overview"
-        '
-        'cardBooks
-        '
-        Me.cardBooks.BackColor = System.Drawing.Color.Transparent
-        Me.cardBooks.BorderRadius = 10
-        Me.cardBooks.Controls.Add(Me.lblCardBooksTitle)
-        Me.cardBooks.Controls.Add(Me.lblTotalBooksCount)
-        Me.cardBooks.FillColor = System.Drawing.Color.White
-        Me.cardBooks.Location = New System.Drawing.Point(30, 80)
-        Me.cardBooks.Name = "cardBooks"
-        Me.cardBooks.ShadowDecoration.BorderRadius = 10
-        Me.cardBooks.ShadowDecoration.Enabled = True
-        Me.cardBooks.ShadowDecoration.Parent = Me.cardBooks
-        Me.cardBooks.Size = New System.Drawing.Size(260, 130)
-        Me.cardBooks.TabIndex = 1
-        '
-        'lblCardBooksTitle
-        '
-        Me.lblCardBooksTitle.AutoSize = True
-        Me.lblCardBooksTitle.BackColor = System.Drawing.Color.Transparent
-        Me.lblCardBooksTitle.Font = New System.Drawing.Font("Segoe UI Semibold", 12.0!, System.Drawing.FontStyle.Bold)
-        Me.lblCardBooksTitle.ForeColor = System.Drawing.Color.Gray
-        Me.lblCardBooksTitle.Location = New System.Drawing.Point(15, 15)
-        Me.lblCardBooksTitle.Name = "lblCardBooksTitle"
-        Me.lblCardBooksTitle.Size = New System.Drawing.Size(94, 21)
-        Me.lblCardBooksTitle.TabIndex = 0
-        Me.lblCardBooksTitle.Text = "Total Books"
+        Me.pnlBooksCard.BackColor = System.Drawing.Color.Transparent
+        Me.pnlBooksCard.BorderColor = System.Drawing.Color.Gainsboro
+        Me.pnlBooksCard.BorderRadius = 20
+        Me.pnlBooksCard.BorderThickness = 1
+        Me.pnlBooksCard.Controls.Add(Me.lblTotalBooksCount)
+        Me.pnlBooksCard.Controls.Add(Me.lblBooksTitle)
+        Me.pnlBooksCard.FillColor = System.Drawing.Color.White
+        Me.pnlBooksCard.Location = New System.Drawing.Point(421, 187)
+        Me.pnlBooksCard.Name = "pnlBooksCard"
+        Me.pnlBooksCard.ShadowDecoration.Depth = 10
+        Me.pnlBooksCard.ShadowDecoration.Enabled = True
+        Me.pnlBooksCard.Size = New System.Drawing.Size(250, 130)
+        Me.pnlBooksCard.TabIndex = 3
         '
         'lblTotalBooksCount
         '
-        Me.lblTotalBooksCount.AutoSize = True
         Me.lblTotalBooksCount.BackColor = System.Drawing.Color.Transparent
-        Me.lblTotalBooksCount.Font = New System.Drawing.Font("Segoe UI", 28.0!, System.Drawing.FontStyle.Bold)
-        Me.lblTotalBooksCount.ForeColor = System.Drawing.Color.FromArgb(CType(CType(27, Byte), Integer), CType(CType(58, Byte), Integer), CType(CType(160, Byte), Integer))
-        Me.lblTotalBooksCount.Location = New System.Drawing.Point(15, 50)
+        Me.lblTotalBooksCount.Font = New System.Drawing.Font("Segoe UI", 26.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblTotalBooksCount.Location = New System.Drawing.Point(22, 55)
         Me.lblTotalBooksCount.Name = "lblTotalBooksCount"
-        Me.lblTotalBooksCount.Size = New System.Drawing.Size(44, 51)
+        Me.lblTotalBooksCount.Size = New System.Drawing.Size(23, 49)
         Me.lblTotalBooksCount.TabIndex = 1
         Me.lblTotalBooksCount.Text = "0"
         '
-        'cardStudents
+        'lblBooksTitle
         '
-        Me.cardStudents.BackColor = System.Drawing.Color.Transparent
-        Me.cardStudents.BorderRadius = 10
-        Me.cardStudents.Controls.Add(Me.lblCardStudentsTitle)
-        Me.cardStudents.Controls.Add(Me.lblTotalStudentsCount)
-        Me.cardStudents.FillColor = System.Drawing.Color.White
-        Me.cardStudents.Location = New System.Drawing.Point(320, 80)
-        Me.cardStudents.Name = "cardStudents"
-        Me.cardStudents.ShadowDecoration.BorderRadius = 10
-        Me.cardStudents.ShadowDecoration.Enabled = True
-        Me.cardStudents.ShadowDecoration.Parent = Me.cardStudents
-        Me.cardStudents.Size = New System.Drawing.Size(260, 130)
-        Me.cardStudents.TabIndex = 2
+        Me.lblBooksTitle.BackColor = System.Drawing.Color.Transparent
+        Me.lblBooksTitle.Font = New System.Drawing.Font("Segoe UI", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblBooksTitle.ForeColor = System.Drawing.SystemColors.MenuHighlight
+        Me.lblBooksTitle.Location = New System.Drawing.Point(20, 20)
+        Me.lblBooksTitle.Name = "lblBooksTitle"
+        Me.lblBooksTitle.Size = New System.Drawing.Size(86, 22)
+        Me.lblBooksTitle.TabIndex = 0
+        Me.lblBooksTitle.Text = "Total Books"
+        Me.lblBooksTitle.TextAlignment = System.Drawing.ContentAlignment.TopCenter
         '
-        'lblCardStudentsTitle
+        'pnlMembers
         '
-        Me.lblCardStudentsTitle.AutoSize = True
-        Me.lblCardStudentsTitle.BackColor = System.Drawing.Color.Transparent
-        Me.lblCardStudentsTitle.Font = New System.Drawing.Font("Segoe UI Semibold", 12.0!, System.Drawing.FontStyle.Bold)
-        Me.lblCardStudentsTitle.ForeColor = System.Drawing.Color.Gray
-        Me.lblCardStudentsTitle.Location = New System.Drawing.Point(15, 15)
-        Me.lblCardStudentsTitle.Name = "lblCardStudentsTitle"
-        Me.lblCardStudentsTitle.Size = New System.Drawing.Size(159, 21)
-        Me.lblCardStudentsTitle.TabIndex = 0
-        Me.lblCardStudentsTitle.Text = "Registered Students"
+        Me.pnlMembers.BackColor = System.Drawing.Color.Transparent
+        Me.pnlMembers.BorderColor = System.Drawing.Color.Gainsboro
+        Me.pnlMembers.BorderRadius = 20
+        Me.pnlMembers.BorderThickness = 1
+        Me.pnlMembers.Controls.Add(Me.Guna2HtmlLabel2)
+        Me.pnlMembers.Controls.Add(Me.lblTotalMembersCount)
+        Me.pnlMembers.FillColor = System.Drawing.Color.White
+        Me.pnlMembers.Location = New System.Drawing.Point(785, 187)
+        Me.pnlMembers.Name = "pnlMembers"
+        Me.pnlMembers.ShadowDecoration.Depth = 10
+        Me.pnlMembers.ShadowDecoration.Enabled = True
+        Me.pnlMembers.Size = New System.Drawing.Size(250, 130)
+        Me.pnlMembers.TabIndex = 4
         '
-        'lblTotalStudentsCount
+        'Guna2HtmlLabel2
         '
-        Me.lblTotalStudentsCount.AutoSize = True
-        Me.lblTotalStudentsCount.BackColor = System.Drawing.Color.Transparent
-        Me.lblTotalStudentsCount.Font = New System.Drawing.Font("Segoe UI", 28.0!, System.Drawing.FontStyle.Bold)
-        Me.lblTotalStudentsCount.ForeColor = System.Drawing.Color.FromArgb(CType(CType(8, Byte), Integer), CType(CType(102, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.lblTotalStudentsCount.Location = New System.Drawing.Point(15, 50)
-        Me.lblTotalStudentsCount.Name = "lblTotalStudentsCount"
-        Me.lblTotalStudentsCount.Size = New System.Drawing.Size(44, 51)
-        Me.lblTotalStudentsCount.TabIndex = 1
-        Me.lblTotalStudentsCount.Text = "0"
+        Me.Guna2HtmlLabel2.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2HtmlLabel2.Font = New System.Drawing.Font("Segoe UI", 26.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Guna2HtmlLabel2.Location = New System.Drawing.Point(22, 55)
+        Me.Guna2HtmlLabel2.Name = "Guna2HtmlLabel2"
+        Me.Guna2HtmlLabel2.Size = New System.Drawing.Size(23, 49)
+        Me.Guna2HtmlLabel2.TabIndex = 1
+        Me.Guna2HtmlLabel2.Text = "0"
         '
-        'cardBorrows
+        'lblTotalMembersCount
         '
-        Me.cardBorrows.BackColor = System.Drawing.Color.Transparent
-        Me.cardBorrows.BorderRadius = 10
-        Me.cardBorrows.Controls.Add(Me.lblCardBorrowsTitle)
-        Me.cardBorrows.Controls.Add(Me.lblActiveBorrowsCount)
-        Me.cardBorrows.FillColor = System.Drawing.Color.White
-        Me.cardBorrows.Location = New System.Drawing.Point(610, 80)
-        Me.cardBorrows.Name = "cardBorrows"
-        Me.cardBorrows.ShadowDecoration.BorderRadius = 10
-        Me.cardBorrows.ShadowDecoration.Enabled = True
-        Me.cardBorrows.ShadowDecoration.Parent = Me.cardBorrows
-        Me.cardBorrows.Size = New System.Drawing.Size(260, 130)
-        Me.cardBorrows.TabIndex = 3
+        Me.lblTotalMembersCount.BackColor = System.Drawing.Color.Transparent
+        Me.lblTotalMembersCount.Font = New System.Drawing.Font("Segoe UI", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblTotalMembersCount.ForeColor = System.Drawing.Color.YellowGreen
+        Me.lblTotalMembersCount.Location = New System.Drawing.Point(20, 20)
+        Me.lblTotalMembersCount.Name = "lblTotalMembersCount"
+        Me.lblTotalMembersCount.Size = New System.Drawing.Size(69, 22)
+        Me.lblTotalMembersCount.TabIndex = 0
+        Me.lblTotalMembersCount.Text = "Members"
+        Me.lblTotalMembersCount.TextAlignment = System.Drawing.ContentAlignment.TopCenter
         '
-        'lblCardBorrowsTitle
+        'pnlBorrowedBooks
         '
-        Me.lblCardBorrowsTitle.AutoSize = True
-        Me.lblCardBorrowsTitle.BackColor = System.Drawing.Color.Transparent
-        Me.lblCardBorrowsTitle.Font = New System.Drawing.Font("Segoe UI Semibold", 12.0!, System.Drawing.FontStyle.Bold)
-        Me.lblCardBorrowsTitle.ForeColor = System.Drawing.Color.Gray
-        Me.lblCardBorrowsTitle.Location = New System.Drawing.Point(15, 15)
-        Me.lblCardBorrowsTitle.Name = "lblCardBorrowsTitle"
-        Me.lblCardBorrowsTitle.Size = New System.Drawing.Size(133, 21)
-        Me.lblCardBorrowsTitle.TabIndex = 0
-        Me.lblCardBorrowsTitle.Text = "Active Borrowed"
+        Me.pnlBorrowedBooks.BackColor = System.Drawing.Color.Transparent
+        Me.pnlBorrowedBooks.BorderColor = System.Drawing.Color.Gainsboro
+        Me.pnlBorrowedBooks.BorderRadius = 20
+        Me.pnlBorrowedBooks.BorderThickness = 1
+        Me.pnlBorrowedBooks.Controls.Add(Me.Guna2HtmlLabel3)
+        Me.pnlBorrowedBooks.Controls.Add(Me.lblBorrowedBooksCount)
+        Me.pnlBorrowedBooks.FillColor = System.Drawing.Color.White
+        Me.pnlBorrowedBooks.Location = New System.Drawing.Point(1151, 187)
+        Me.pnlBorrowedBooks.Name = "pnlBorrowedBooks"
+        Me.pnlBorrowedBooks.ShadowDecoration.Depth = 10
+        Me.pnlBorrowedBooks.ShadowDecoration.Enabled = True
+        Me.pnlBorrowedBooks.Size = New System.Drawing.Size(250, 130)
+        Me.pnlBorrowedBooks.TabIndex = 5
         '
-        'lblActiveBorrowsCount
+        'Guna2HtmlLabel3
         '
-        Me.lblActiveBorrowsCount.AutoSize = True
-        Me.lblActiveBorrowsCount.BackColor = System.Drawing.Color.Transparent
-        Me.lblActiveBorrowsCount.Font = New System.Drawing.Font("Segoe UI", 28.0!, System.Drawing.FontStyle.Bold)
-        Me.lblActiveBorrowsCount.ForeColor = System.Drawing.Color.FromArgb(CType(CType(251, Byte), Integer), CType(CType(30, Byte), Integer), CType(CType(8, Byte), Integer))
-        Me.lblActiveBorrowsCount.Location = New System.Drawing.Point(15, 50)
-        Me.lblActiveBorrowsCount.Name = "lblActiveBorrowsCount"
-        Me.lblActiveBorrowsCount.Size = New System.Drawing.Size(44, 51)
-        Me.lblActiveBorrowsCount.TabIndex = 1
-        Me.lblActiveBorrowsCount.Text = "0"
+        Me.Guna2HtmlLabel3.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2HtmlLabel3.Font = New System.Drawing.Font("Segoe UI", 26.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Guna2HtmlLabel3.Location = New System.Drawing.Point(22, 55)
+        Me.Guna2HtmlLabel3.Name = "Guna2HtmlLabel3"
+        Me.Guna2HtmlLabel3.Size = New System.Drawing.Size(23, 49)
+        Me.Guna2HtmlLabel3.TabIndex = 1
+        Me.Guna2HtmlLabel3.Text = "0"
+        '
+        'lblBorrowedBooksCount
+        '
+        Me.lblBorrowedBooksCount.BackColor = System.Drawing.Color.Transparent
+        Me.lblBorrowedBooksCount.Font = New System.Drawing.Font("Segoe UI", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblBorrowedBooksCount.ForeColor = System.Drawing.Color.DarkOrange
+        Me.lblBorrowedBooksCount.Location = New System.Drawing.Point(20, 20)
+        Me.lblBorrowedBooksCount.Name = "lblBorrowedBooksCount"
+        Me.lblBorrowedBooksCount.Size = New System.Drawing.Size(119, 22)
+        Me.lblBorrowedBooksCount.TabIndex = 0
+        Me.lblBorrowedBooksCount.Text = "Borrowed Books"
+        Me.lblBorrowedBooksCount.TextAlignment = System.Drawing.ContentAlignment.TopCenter
+        '
+        'Guna2HtmlLabel4
+        '
+        Me.Guna2HtmlLabel4.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2HtmlLabel4.Font = New System.Drawing.Font("Segoe UI", 15.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Guna2HtmlLabel4.ForeColor = System.Drawing.Color.Black
+        Me.Guna2HtmlLabel4.Location = New System.Drawing.Point(399, 390)
+        Me.Guna2HtmlLabel4.Name = "Guna2HtmlLabel4"
+        Me.Guna2HtmlLabel4.Size = New System.Drawing.Size(151, 32)
+        Me.Guna2HtmlLabel4.TabIndex = 6
+        Me.Guna2HtmlLabel4.Text = "Recent Activity"
+        '
+        'Guna2Separator1
+        '
+        Me.Guna2Separator1.Location = New System.Drawing.Point(384, 335)
+        Me.Guna2Separator1.Name = "Guna2Separator1"
+        Me.Guna2Separator1.Size = New System.Drawing.Size(1055, 60)
+        Me.Guna2Separator1.TabIndex = 7
+        '
+        'pnlRecentActivity
+        '
+        Me.pnlRecentActivity.BorderRadius = 10
+        Me.pnlRecentActivity.Controls.Add(Me.dgvRecentActivity)
+        Me.pnlRecentActivity.FillColor = System.Drawing.Color.White
+        Me.pnlRecentActivity.Location = New System.Drawing.Point(399, 428)
+        Me.pnlRecentActivity.Name = "pnlRecentActivity"
+        Me.pnlRecentActivity.Size = New System.Drawing.Size(1002, 315)
+        Me.pnlRecentActivity.TabIndex = 8
+        '
+        'dgvRecentActivity
+        '
+        Me.dgvRecentActivity.AllowUserToAddRows = False
+        Me.dgvRecentActivity.AllowUserToDeleteRows = False
+        DataGridViewCellStyle37.BackColor = System.Drawing.Color.White
+        Me.dgvRecentActivity.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle37
+        Me.dgvRecentActivity.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        DataGridViewCellStyle38.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle38.BackColor = System.Drawing.Color.FromArgb(CType(CType(100, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(255, Byte), Integer))
+        DataGridViewCellStyle38.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle38.ForeColor = System.Drawing.Color.White
+        DataGridViewCellStyle38.SelectionBackColor = System.Drawing.SystemColors.Highlight
+        DataGridViewCellStyle38.SelectionForeColor = System.Drawing.SystemColors.HighlightText
+        DataGridViewCellStyle38.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.dgvRecentActivity.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle38
+        Me.dgvRecentActivity.ColumnHeadersHeight = 19
+        Me.dgvRecentActivity.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing
+        Me.dgvRecentActivity.Columns.AddRange(New System.Windows.Forms.DataGridViewColumn() {Me.colDate, Me.colStudentName, Me.colActivityBookTitle, Me.colTransactionBarcode, Me.colAction})
+        DataGridViewCellStyle39.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle39.BackColor = System.Drawing.Color.White
+        DataGridViewCellStyle39.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle39.ForeColor = System.Drawing.Color.Chartreuse
+        DataGridViewCellStyle39.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
+        DataGridViewCellStyle39.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(71, Byte), Integer), CType(CType(69, Byte), Integer), CType(CType(94, Byte), Integer))
+        DataGridViewCellStyle39.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.dgvRecentActivity.DefaultCellStyle = DataGridViewCellStyle39
+        Me.dgvRecentActivity.GridColor = System.Drawing.Color.White
+        Me.dgvRecentActivity.Location = New System.Drawing.Point(0, 0)
+        Me.dgvRecentActivity.Name = "dgvRecentActivity"
+        Me.dgvRecentActivity.ReadOnly = True
+        Me.dgvRecentActivity.RowHeadersVisible = False
+        Me.dgvRecentActivity.Size = New System.Drawing.Size(1002, 315)
+        Me.dgvRecentActivity.TabIndex = 0
+        Me.dgvRecentActivity.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White
+        Me.dgvRecentActivity.ThemeStyle.GridColor = System.Drawing.Color.White
+        Me.dgvRecentActivity.ThemeStyle.HeaderStyle.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.dgvRecentActivity.ThemeStyle.HeaderStyle.Height = 19
+        Me.dgvRecentActivity.ThemeStyle.ReadOnly = True
+        Me.dgvRecentActivity.ThemeStyle.RowsStyle.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.dgvRecentActivity.ThemeStyle.RowsStyle.ForeColor = System.Drawing.Color.Chartreuse
+        '
+        'colDate
+        '
+        Me.colDate.HeaderText = "Date"
+        Me.colDate.Name = "colDate"
+        Me.colDate.ReadOnly = True
+        '
+        'colStudentName
+        '
+        Me.colStudentName.HeaderText = "Student Name"
+        Me.colStudentName.Name = "colStudentName"
+        Me.colStudentName.ReadOnly = True
+        '
+        'colActivityBookTitle
+        '
+        Me.colActivityBookTitle.HeaderText = "Book Title"
+        Me.colActivityBookTitle.Name = "colActivityBookTitle"
+        Me.colActivityBookTitle.ReadOnly = True
+        '
+        'colTransactionBarcode
+        '
+        Me.colTransactionBarcode.HeaderText = "Barcode"
+        Me.colTransactionBarcode.Name = "colTransactionBarcode"
+        Me.colTransactionBarcode.ReadOnly = True
+        '
+        'colAction
+        '
+        Me.colAction.HeaderText = "Status"
+        Me.colAction.Name = "colAction"
+        Me.colAction.ReadOnly = True
         '
         'pnlBooks
         '
-        Me.pnlBooks.Controls.Add(Me.lblBooksTitle)
-        Me.pnlBooks.Controls.Add(Me.pnlBooksForm)
+        Me.pnlBooks.BackColor = System.Drawing.Color.White
         Me.pnlBooks.Controls.Add(Me.dgvBooks)
-        Me.pnlBooks.Location = New System.Drawing.Point(6, 6)
+        Me.pnlBooks.Controls.Add(Me.Guna2Panel3)
+        Me.pnlBooks.Controls.Add(Me.btnDeleteBook)
+        Me.pnlBooks.Controls.Add(Me.btnUpdateBook)
+        Me.pnlBooks.Controls.Add(Me.txtCopies)
+        Me.pnlBooks.Controls.Add(Me.txtBookBarcode)
+        Me.pnlBooks.Controls.Add(Me.txtCourseCode)
+        Me.pnlBooks.Controls.Add(Me.Guna2HtmlLabel7)
+        Me.pnlBooks.Controls.Add(Me.Guna2HtmlLabel6)
+        Me.pnlBooks.Controls.Add(Me.Guna2Separator2)
+        Me.pnlBooks.Controls.Add(Me.btnAddBook)
+        Me.pnlBooks.Controls.Add(Me.txtAuthor)
+        Me.pnlBooks.Controls.Add(Me.txtEdition)
+        Me.pnlBooks.Controls.Add(Me.txtCopyright)
+        Me.pnlBooks.Controls.Add(Me.txtBookTitle)
+        Me.pnlBooks.Controls.Add(Me.Guna2HtmlLabel5)
+        Me.pnlBooks.FillColor = System.Drawing.Color.White
+        Me.pnlBooks.Location = New System.Drawing.Point(327, 0)
         Me.pnlBooks.Name = "pnlBooks"
-        Me.pnlBooks.Size = New System.Drawing.Size(968, 628)
-        Me.pnlBooks.TabIndex = 1
-        '
-        'lblBooksTitle
-        '
-        Me.lblBooksTitle.AutoSize = True
-        Me.lblBooksTitle.Font = New System.Drawing.Font("Segoe UI", 18.0!, System.Drawing.FontStyle.Bold)
-        Me.lblBooksTitle.ForeColor = System.Drawing.Color.FromArgb(CType(CType(27, Byte), Integer), CType(CType(58, Byte), Integer), CType(CType(160, Byte), Integer))
-        Me.lblBooksTitle.Location = New System.Drawing.Point(24, 20)
-        Me.lblBooksTitle.Name = "lblBooksTitle"
-        Me.lblBooksTitle.Size = New System.Drawing.Size(228, 32)
-        Me.lblBooksTitle.TabIndex = 0
-        Me.lblBooksTitle.Text = "Books Information"
-        '
-        'pnlBooksForm
-        '
-        Me.pnlBooksForm.BackColor = System.Drawing.Color.White
-        Me.pnlBooksForm.Controls.Add(Me.lblBookISBN)
-        Me.pnlBooksForm.Controls.Add(Me.txtBookISBN)
-        Me.pnlBooksForm.Controls.Add(Me.lblBookTitle)
-        Me.pnlBooksForm.Controls.Add(Me.txtBookTitle)
-        Me.pnlBooksForm.Controls.Add(Me.lblBookAuthor)
-        Me.pnlBooksForm.Controls.Add(Me.txtBookAuthor)
-        Me.pnlBooksForm.Controls.Add(Me.lblBookCategory)
-        Me.pnlBooksForm.Controls.Add(Me.cmbBookCategory)
-        Me.pnlBooksForm.Controls.Add(Me.lblBookPublisher)
-        Me.pnlBooksForm.Controls.Add(Me.txtBookPublisher)
-        Me.pnlBooksForm.Controls.Add(Me.lblBookYear)
-        Me.pnlBooksForm.Controls.Add(Me.txtBookYear)
-        Me.pnlBooksForm.Controls.Add(Me.btnAddBook)
-        Me.pnlBooksForm.Location = New System.Drawing.Point(30, 70)
-        Me.pnlBooksForm.Name = "pnlBooksForm"
-        Me.pnlBooksForm.Size = New System.Drawing.Size(320, 530)
-        Me.pnlBooksForm.TabIndex = 1
-        '
-        'lblBookISBN
-        '
-        Me.lblBookISBN.AutoSize = True
-        Me.lblBookISBN.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblBookISBN.Location = New System.Drawing.Point(15, 15)
-        Me.lblBookISBN.Name = "lblBookISBN"
-        Me.lblBookISBN.Size = New System.Drawing.Size(37, 17)
-        Me.lblBookISBN.TabIndex = 0
-        Me.lblBookISBN.Text = "ISBN"
-        '
-        'txtBookISBN
-        '
-        Me.txtBookISBN.Cursor = System.Windows.Forms.Cursors.IBeam
-        Me.txtBookISBN.DefaultText = ""
-        Me.txtBookISBN.DisabledState.Parent = Me.txtBookISBN
-        Me.txtBookISBN.FocusedState.Parent = Me.txtBookISBN
-        Me.txtBookISBN.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.txtBookISBN.HoverState.Parent = Me.txtBookISBN
-        Me.txtBookISBN.Location = New System.Drawing.Point(15, 35)
-        Me.txtBookISBN.Margin = New System.Windows.Forms.Padding(4, 3, 4, 3)
-        Me.txtBookISBN.Name = "txtBookISBN"
-        Me.txtBookISBN.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
-        Me.txtBookISBN.PlaceholderText = ""
-        Me.txtBookISBN.SelectedText = ""
-        Me.txtBookISBN.ShadowDecoration.Parent = Me.txtBookISBN
-        Me.txtBookISBN.Size = New System.Drawing.Size(290, 30)
-        Me.txtBookISBN.TabIndex = 1
-        '
-        'lblBookTitle
-        '
-        Me.lblBookTitle.AutoSize = True
-        Me.lblBookTitle.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblBookTitle.Location = New System.Drawing.Point(15, 80)
-        Me.lblBookTitle.Name = "lblBookTitle"
-        Me.lblBookTitle.Size = New System.Drawing.Size(33, 17)
-        Me.lblBookTitle.TabIndex = 2
-        Me.lblBookTitle.Text = "Title"
-        '
-        'txtBookTitle
-        '
-        Me.txtBookTitle.Cursor = System.Windows.Forms.Cursors.IBeam
-        Me.txtBookTitle.DefaultText = ""
-        Me.txtBookTitle.DisabledState.Parent = Me.txtBookTitle
-        Me.txtBookTitle.FocusedState.Parent = Me.txtBookTitle
-        Me.txtBookTitle.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.txtBookTitle.HoverState.Parent = Me.txtBookTitle
-        Me.txtBookTitle.Location = New System.Drawing.Point(15, 100)
-        Me.txtBookTitle.Margin = New System.Windows.Forms.Padding(4, 3, 4, 3)
-        Me.txtBookTitle.Name = "txtBookTitle"
-        Me.txtBookTitle.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
-        Me.txtBookTitle.PlaceholderText = ""
-        Me.txtBookTitle.SelectedText = ""
-        Me.txtBookTitle.ShadowDecoration.Parent = Me.txtBookTitle
-        Me.txtBookTitle.Size = New System.Drawing.Size(290, 30)
-        Me.txtBookTitle.TabIndex = 3
-        '
-        'lblBookAuthor
-        '
-        Me.lblBookAuthor.AutoSize = True
-        Me.lblBookAuthor.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblBookAuthor.Location = New System.Drawing.Point(15, 145)
-        Me.lblBookAuthor.Name = "lblBookAuthor"
-        Me.lblBookAuthor.Size = New System.Drawing.Size(51, 17)
-        Me.lblBookAuthor.TabIndex = 4
-        Me.lblBookAuthor.Text = "Author"
-        '
-        'txtBookAuthor
-        '
-        Me.txtBookAuthor.Cursor = System.Windows.Forms.Cursors.IBeam
-        Me.txtBookAuthor.DefaultText = ""
-        Me.txtBookAuthor.DisabledState.Parent = Me.txtBookAuthor
-        Me.txtBookAuthor.FocusedState.Parent = Me.txtBookAuthor
-        Me.txtBookAuthor.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.txtBookAuthor.HoverState.Parent = Me.txtBookAuthor
-        Me.txtBookAuthor.Location = New System.Drawing.Point(15, 165)
-        Me.txtBookAuthor.Margin = New System.Windows.Forms.Padding(4, 3, 4, 3)
-        Me.txtBookAuthor.Name = "txtBookAuthor"
-        Me.txtBookAuthor.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
-        Me.txtBookAuthor.PlaceholderText = ""
-        Me.txtBookAuthor.SelectedText = ""
-        Me.txtBookAuthor.ShadowDecoration.Parent = Me.txtBookAuthor
-        Me.txtBookAuthor.Size = New System.Drawing.Size(290, 30)
-        Me.txtBookAuthor.TabIndex = 5
-        '
-        'lblBookCategory
-        '
-        Me.lblBookCategory.AutoSize = True
-        Me.lblBookCategory.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblBookCategory.Location = New System.Drawing.Point(15, 210)
-        Me.lblBookCategory.Name = "lblBookCategory"
-        Me.lblBookCategory.Size = New System.Drawing.Size(64, 17)
-        Me.lblBookCategory.TabIndex = 6
-        Me.lblBookCategory.Text = "Category"
-        '
-        'cmbBookCategory
-        '
-        Me.cmbBookCategory.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
-        Me.cmbBookCategory.Font = New System.Drawing.Font("Segoe UI", 9.5!)
-        Me.cmbBookCategory.Location = New System.Drawing.Point(15, 230)
-        Me.cmbBookCategory.Name = "cmbBookCategory"
-        Me.cmbBookCategory.Size = New System.Drawing.Size(290, 25)
-        Me.cmbBookCategory.TabIndex = 7
-        '
-        'lblBookPublisher
-        '
-        Me.lblBookPublisher.AutoSize = True
-        Me.lblBookPublisher.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblBookPublisher.Location = New System.Drawing.Point(15, 275)
-        Me.lblBookPublisher.Name = "lblBookPublisher"
-        Me.lblBookPublisher.Size = New System.Drawing.Size(64, 17)
-        Me.lblBookPublisher.TabIndex = 8
-        Me.lblBookPublisher.Text = "Publisher"
-        '
-        'txtBookPublisher
-        '
-        Me.txtBookPublisher.Cursor = System.Windows.Forms.Cursors.IBeam
-        Me.txtBookPublisher.DefaultText = ""
-        Me.txtBookPublisher.DisabledState.Parent = Me.txtBookPublisher
-        Me.txtBookPublisher.FocusedState.Parent = Me.txtBookPublisher
-        Me.txtBookPublisher.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.txtBookPublisher.HoverState.Parent = Me.txtBookPublisher
-        Me.txtBookPublisher.Location = New System.Drawing.Point(15, 295)
-        Me.txtBookPublisher.Margin = New System.Windows.Forms.Padding(4, 3, 4, 3)
-        Me.txtBookPublisher.Name = "txtBookPublisher"
-        Me.txtBookPublisher.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
-        Me.txtBookPublisher.PlaceholderText = ""
-        Me.txtBookPublisher.SelectedText = ""
-        Me.txtBookPublisher.ShadowDecoration.Parent = Me.txtBookPublisher
-        Me.txtBookPublisher.Size = New System.Drawing.Size(290, 30)
-        Me.txtBookPublisher.TabIndex = 9
-        '
-        'lblBookYear
-        '
-        Me.lblBookYear.AutoSize = True
-        Me.lblBookYear.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblBookYear.Location = New System.Drawing.Point(15, 340)
-        Me.lblBookYear.Name = "lblBookYear"
-        Me.lblBookYear.Size = New System.Drawing.Size(82, 17)
-        Me.lblBookYear.TabIndex = 10
-        Me.lblBookYear.Text = "Publish Year"
-        '
-        'txtBookYear
-        '
-        Me.txtBookYear.Cursor = System.Windows.Forms.Cursors.IBeam
-        Me.txtBookYear.DefaultText = ""
-        Me.txtBookYear.DisabledState.Parent = Me.txtBookYear
-        Me.txtBookYear.FocusedState.Parent = Me.txtBookYear
-        Me.txtBookYear.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.txtBookYear.HoverState.Parent = Me.txtBookYear
-        Me.txtBookYear.Location = New System.Drawing.Point(15, 360)
-        Me.txtBookYear.Margin = New System.Windows.Forms.Padding(4, 3, 4, 3)
-        Me.txtBookYear.Name = "txtBookYear"
-        Me.txtBookYear.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
-        Me.txtBookYear.PlaceholderText = ""
-        Me.txtBookYear.SelectedText = ""
-        Me.txtBookYear.ShadowDecoration.Parent = Me.txtBookYear
-        Me.txtBookYear.Size = New System.Drawing.Size(290, 30)
-        Me.txtBookYear.TabIndex = 11
-        '
-        'btnAddBook
-        '
-        Me.btnAddBook.BorderRadius = 5
-        Me.btnAddBook.CheckedState.Parent = Me.btnAddBook
-        Me.btnAddBook.CustomImages.Parent = Me.btnAddBook
-        Me.btnAddBook.FillColor = System.Drawing.Color.FromArgb(CType(CType(27, Byte), Integer), CType(CType(58, Byte), Integer), CType(CType(160, Byte), Integer))
-        Me.btnAddBook.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.btnAddBook.ForeColor = System.Drawing.Color.White
-        Me.btnAddBook.HoverState.Parent = Me.btnAddBook
-        Me.btnAddBook.Location = New System.Drawing.Point(15, 420)
-        Me.btnAddBook.Name = "btnAddBook"
-        Me.btnAddBook.ShadowDecoration.Parent = Me.btnAddBook
-        Me.btnAddBook.Size = New System.Drawing.Size(290, 40)
-        Me.btnAddBook.TabIndex = 12
-        Me.btnAddBook.Text = "Register Book"
+        Me.pnlBooks.Size = New System.Drawing.Size(1127, 907)
+        Me.pnlBooks.TabIndex = 9
+        Me.pnlBooks.Visible = False
         '
         'dgvBooks
         '
         Me.dgvBooks.AllowUserToAddRows = False
-        Me.dgvBooks.AllowUserToDeleteRows = False
-        Me.dgvBooks.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill
-        Me.dgvBooks.BackgroundColor = System.Drawing.Color.White
-        Me.dgvBooks.ForeColor = System.Drawing.Color.FromArgb(CType(CType(64, Byte), Integer), CType(CType(64, Byte), Integer), CType(CType(64, Byte), Integer))
-        Me.dgvBooks.GridColor = System.Drawing.Color.FromArgb(CType(CType(230, Byte), Integer), CType(CType(230, Byte), Integer), CType(CType(230, Byte), Integer))
-        Me.dgvBooks.BorderStyle = System.Windows.Forms.BorderStyle.None
-        Me.dgvBooks.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        Me.dgvBooks.Location = New System.Drawing.Point(370, 70)
+        DataGridViewCellStyle40.BackColor = System.Drawing.Color.White
+        Me.dgvBooks.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle40
+        Me.dgvBooks.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        DataGridViewCellStyle41.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle41.BackColor = System.Drawing.Color.FromArgb(CType(CType(100, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(255, Byte), Integer))
+        DataGridViewCellStyle41.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle41.ForeColor = System.Drawing.Color.White
+        DataGridViewCellStyle41.SelectionBackColor = System.Drawing.SystemColors.Highlight
+        DataGridViewCellStyle41.SelectionForeColor = System.Drawing.SystemColors.HighlightText
+        DataGridViewCellStyle41.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.dgvBooks.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle41
+        Me.dgvBooks.ColumnHeadersHeight = 4
+        Me.dgvBooks.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing
+        Me.dgvBooks.Columns.AddRange(New System.Windows.Forms.DataGridViewColumn() {Me.colBookID, Me.colTitle, Me.colCopyright, Me.colEdition, Me.colAuthor, Me.colCourseCode, Me.colBookBarcode, Me.colCopies, Me.colBookStatus})
+        DataGridViewCellStyle42.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle42.BackColor = System.Drawing.Color.White
+        DataGridViewCellStyle42.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle42.ForeColor = System.Drawing.Color.Chartreuse
+        DataGridViewCellStyle42.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
+        DataGridViewCellStyle42.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(71, Byte), Integer), CType(CType(69, Byte), Integer), CType(CType(94, Byte), Integer))
+        DataGridViewCellStyle42.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.dgvBooks.DefaultCellStyle = DataGridViewCellStyle42
+        Me.dgvBooks.GridColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.dgvBooks.Location = New System.Drawing.Point(458, 155)
         Me.dgvBooks.Name = "dgvBooks"
         Me.dgvBooks.ReadOnly = True
         Me.dgvBooks.RowHeadersVisible = False
-        Me.dgvBooks.EnableHeadersVisualStyles = False
-        Me.dgvBooks.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None
-        Me.dgvBooks.ColumnHeadersDefaultCellStyle.BackColor = System.Drawing.Color.FromArgb(CType(CType(27, Byte), Integer), CType(CType(58, Byte), Integer), CType(CType(160, Byte), Integer))
-        Me.dgvBooks.ColumnHeadersDefaultCellStyle.ForeColor = System.Drawing.Color.White
-        Me.dgvBooks.ColumnHeadersDefaultCellStyle.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.dgvBooks.ColumnHeadersDefaultCellStyle.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        Me.dgvBooks.DefaultCellStyle.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(8, Byte), Integer), CType(CType(102, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.dgvBooks.DefaultCellStyle.SelectionForeColor = System.Drawing.Color.White
-        Me.dgvBooks.DefaultCellStyle.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.dgvBooks.DefaultCellStyle.Padding = New System.Windows.Forms.Padding(5, 0, 5, 0)
-        Me.dgvBooks.Size = New System.Drawing.Size(570, 530)
-        Me.dgvBooks.TabIndex = 2
+        Me.dgvBooks.Size = New System.Drawing.Size(587, 378)
+        Me.dgvBooks.TabIndex = 6
+        Me.dgvBooks.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White
+        Me.dgvBooks.ThemeStyle.HeaderStyle.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.dgvBooks.ThemeStyle.HeaderStyle.Height = 4
+        Me.dgvBooks.ThemeStyle.ReadOnly = True
+        Me.dgvBooks.ThemeStyle.RowsStyle.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.dgvBooks.ThemeStyle.RowsStyle.ForeColor = System.Drawing.Color.Chartreuse
         '
-        'pnlStudents
+        'colBookID
         '
-        Me.pnlStudents.Controls.Add(Me.lblStudentsTitle)
-        Me.pnlStudents.Controls.Add(Me.pnlStudentsForm)
-        Me.pnlStudents.Controls.Add(Me.dgvStudents)
-        Me.pnlStudents.Location = New System.Drawing.Point(6, 6)
-        Me.pnlStudents.Name = "pnlStudents"
-        Me.pnlStudents.Size = New System.Drawing.Size(968, 628)
-        Me.pnlStudents.TabIndex = 2
+        Me.colBookID.HeaderText = "ID"
+        Me.colBookID.Name = "colBookID"
+        Me.colBookID.ReadOnly = True
         '
-        'lblStudentsTitle
+        'colTitle
         '
-        Me.lblStudentsTitle.AutoSize = True
-        Me.lblStudentsTitle.Font = New System.Drawing.Font("Segoe UI", 18.0!, System.Drawing.FontStyle.Bold)
-        Me.lblStudentsTitle.ForeColor = System.Drawing.Color.FromArgb(CType(CType(27, Byte), Integer), CType(CType(58, Byte), Integer), CType(CType(160, Byte), Integer))
-        Me.lblStudentsTitle.Location = New System.Drawing.Point(24, 20)
-        Me.lblStudentsTitle.Name = "lblStudentsTitle"
-        Me.lblStudentsTitle.Size = New System.Drawing.Size(228, 32)
-        Me.lblStudentsTitle.TabIndex = 0
-        Me.lblStudentsTitle.Text = "Students Directory"
+        Me.colTitle.FillWeight = 73.85786!
+        Me.colTitle.HeaderText = "Title"
+        Me.colTitle.Name = "colTitle"
+        Me.colTitle.ReadOnly = True
         '
-        'pnlStudentsForm
+        'colCopyright
         '
-        Me.pnlStudentsForm.BackColor = System.Drawing.Color.White
-        Me.pnlStudentsForm.Controls.Add(Me.lblStudentNo)
-        Me.pnlStudentsForm.Controls.Add(Me.txtStudentNo)
-        Me.pnlStudentsForm.Controls.Add(Me.lblStudentFirstName)
-        Me.pnlStudentsForm.Controls.Add(Me.txtStudentFirstName)
-        Me.pnlStudentsForm.Controls.Add(Me.lblStudentLastName)
-        Me.pnlStudentsForm.Controls.Add(Me.txtStudentLastName)
-        Me.pnlStudentsForm.Controls.Add(Me.lblStudentEmail)
-        Me.pnlStudentsForm.Controls.Add(Me.txtStudentEmail)
-        Me.pnlStudentsForm.Controls.Add(Me.lblStudentContact)
-        Me.pnlStudentsForm.Controls.Add(Me.txtStudentContact)
-        Me.pnlStudentsForm.Controls.Add(Me.lblStudentCourse)
-        Me.pnlStudentsForm.Controls.Add(Me.txtStudentCourse)
-        Me.pnlStudentsForm.Controls.Add(Me.btnAddStudent)
-        Me.pnlStudentsForm.Location = New System.Drawing.Point(30, 70)
-        Me.pnlStudentsForm.Name = "pnlStudentsForm"
-        Me.pnlStudentsForm.Size = New System.Drawing.Size(320, 530)
-        Me.pnlStudentsForm.TabIndex = 1
+        Me.colCopyright.FillWeight = 73.85786!
+        Me.colCopyright.HeaderText = "Copyright"
+        Me.colCopyright.Name = "colCopyright"
+        Me.colCopyright.ReadOnly = True
         '
-        'lblStudentNo
+        'colEdition
         '
-        Me.lblStudentNo.AutoSize = True
-        Me.lblStudentNo.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblStudentNo.Location = New System.Drawing.Point(15, 15)
-        Me.lblStudentNo.Name = "lblStudentNo"
-        Me.lblStudentNo.Size = New System.Drawing.Size(110, 17)
-        Me.lblStudentNo.TabIndex = 0
-        Me.lblStudentNo.Text = "Student Number"
+        Me.colEdition.HeaderText = "Edition"
+        Me.colEdition.Name = "colEdition"
+        Me.colEdition.ReadOnly = True
         '
-        'txtStudentNo
+        'colAuthor
         '
-        Me.txtStudentNo.Cursor = System.Windows.Forms.Cursors.IBeam
-        Me.txtStudentNo.DefaultText = ""
-        Me.txtStudentNo.DisabledState.Parent = Me.txtStudentNo
-        Me.txtStudentNo.FocusedState.Parent = Me.txtStudentNo
-        Me.txtStudentNo.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.txtStudentNo.HoverState.Parent = Me.txtStudentNo
-        Me.txtStudentNo.Location = New System.Drawing.Point(15, 35)
-        Me.txtStudentNo.Margin = New System.Windows.Forms.Padding(4, 3, 4, 3)
-        Me.txtStudentNo.Name = "txtStudentNo"
-        Me.txtStudentNo.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
-        Me.txtStudentNo.PlaceholderText = ""
-        Me.txtStudentNo.SelectedText = ""
-        Me.txtStudentNo.ShadowDecoration.Parent = Me.txtStudentNo
-        Me.txtStudentNo.Size = New System.Drawing.Size(290, 30)
-        Me.txtStudentNo.TabIndex = 1
+        Me.colAuthor.HeaderText = "Author"
+        Me.colAuthor.Name = "colAuthor"
+        Me.colAuthor.ReadOnly = True
         '
-        'lblStudentFirstName
+        'colCourseCode
         '
-        Me.lblStudentFirstName.AutoSize = True
-        Me.lblStudentFirstName.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblStudentFirstName.Location = New System.Drawing.Point(15, 80)
-        Me.lblStudentFirstName.Name = "lblStudentFirstName"
-        Me.lblStudentFirstName.Size = New System.Drawing.Size(74, 17)
-        Me.lblStudentFirstName.TabIndex = 2
-        Me.lblStudentFirstName.Text = "First Name"
+        Me.colCourseCode.HeaderText = "Course Code"
+        Me.colCourseCode.Name = "colCourseCode"
+        Me.colCourseCode.ReadOnly = True
         '
-        'txtStudentFirstName
+        'colBookBarcode
         '
-        Me.txtStudentFirstName.Cursor = System.Windows.Forms.Cursors.IBeam
-        Me.txtStudentFirstName.DefaultText = ""
-        Me.txtStudentFirstName.DisabledState.Parent = Me.txtStudentFirstName
-        Me.txtStudentFirstName.FocusedState.Parent = Me.txtStudentFirstName
-        Me.txtStudentFirstName.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.txtStudentFirstName.HoverState.Parent = Me.txtStudentFirstName
-        Me.txtStudentFirstName.Location = New System.Drawing.Point(15, 100)
-        Me.txtStudentFirstName.Margin = New System.Windows.Forms.Padding(4, 3, 4, 3)
-        Me.txtStudentFirstName.Name = "txtStudentFirstName"
-        Me.txtStudentFirstName.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
-        Me.txtStudentFirstName.PlaceholderText = ""
-        Me.txtStudentFirstName.SelectedText = ""
-        Me.txtStudentFirstName.ShadowDecoration.Parent = Me.txtStudentFirstName
-        Me.txtStudentFirstName.Size = New System.Drawing.Size(290, 30)
-        Me.txtStudentFirstName.TabIndex = 3
+        Me.colBookBarcode.HeaderText = "Barcode"
+        Me.colBookBarcode.Name = "colBookBarcode"
+        Me.colBookBarcode.ReadOnly = True
         '
-        'lblStudentLastName
+        'colCopies
         '
-        Me.lblStudentLastName.AutoSize = True
-        Me.lblStudentLastName.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblStudentLastName.Location = New System.Drawing.Point(15, 145)
-        Me.lblStudentLastName.Name = "lblStudentLastName"
-        Me.lblStudentLastName.Size = New System.Drawing.Size(72, 17)
-        Me.lblStudentLastName.TabIndex = 4
-        Me.lblStudentLastName.Text = "Last Name"
+        Me.colCopies.HeaderText = "Copies"
+        Me.colCopies.Name = "colCopies"
+        Me.colCopies.ReadOnly = True
         '
-        'txtStudentLastName
+        'colBookStatus
         '
-        Me.txtStudentLastName.Cursor = System.Windows.Forms.Cursors.IBeam
-        Me.txtStudentLastName.DefaultText = ""
-        Me.txtStudentLastName.DisabledState.Parent = Me.txtStudentLastName
-        Me.txtStudentLastName.FocusedState.Parent = Me.txtStudentLastName
-        Me.txtStudentLastName.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.txtStudentLastName.HoverState.Parent = Me.txtStudentLastName
-        Me.txtStudentLastName.Location = New System.Drawing.Point(15, 165)
-        Me.txtStudentLastName.Margin = New System.Windows.Forms.Padding(4, 3, 4, 3)
-        Me.txtStudentLastName.Name = "txtStudentLastName"
-        Me.txtStudentLastName.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
-        Me.txtStudentLastName.PlaceholderText = ""
-        Me.txtStudentLastName.SelectedText = ""
-        Me.txtStudentLastName.ShadowDecoration.Parent = Me.txtStudentLastName
-        Me.txtStudentLastName.Size = New System.Drawing.Size(290, 30)
-        Me.txtStudentLastName.TabIndex = 5
+        Me.colBookStatus.HeaderText = "Status"
+        Me.colBookStatus.Name = "colBookStatus"
+        Me.colBookStatus.ReadOnly = True
         '
-        'lblStudentEmail
+        'Guna2Panel3
         '
-        Me.lblStudentEmail.AutoSize = True
-        Me.lblStudentEmail.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblStudentEmail.Location = New System.Drawing.Point(15, 210)
-        Me.lblStudentEmail.Name = "lblStudentEmail"
-        Me.lblStudentEmail.Size = New System.Drawing.Size(40, 17)
-        Me.lblStudentEmail.TabIndex = 6
-        Me.lblStudentEmail.Text = "Email"
+        Me.Guna2Panel3.BackgroundImage = Global.LibrarySystem.My.Resources.Resources.icct_logo
+        Me.Guna2Panel3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.Guna2Panel3.Location = New System.Drawing.Point(880, 12)
+        Me.Guna2Panel3.Name = "Guna2Panel3"
+        Me.Guna2Panel3.Size = New System.Drawing.Size(165, 74)
+        Me.Guna2Panel3.TabIndex = 15
         '
-        'txtStudentEmail
+        'btnDeleteBook
         '
-        Me.txtStudentEmail.Cursor = System.Windows.Forms.Cursors.IBeam
-        Me.txtStudentEmail.DefaultText = ""
-        Me.txtStudentEmail.DisabledState.Parent = Me.txtStudentEmail
-        Me.txtStudentEmail.FocusedState.Parent = Me.txtStudentEmail
-        Me.txtStudentEmail.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.txtStudentEmail.HoverState.Parent = Me.txtStudentEmail
-        Me.txtStudentEmail.Location = New System.Drawing.Point(15, 230)
-        Me.txtStudentEmail.Margin = New System.Windows.Forms.Padding(4, 3, 4, 3)
-        Me.txtStudentEmail.Name = "txtStudentEmail"
-        Me.txtStudentEmail.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
-        Me.txtStudentEmail.PlaceholderText = ""
-        Me.txtStudentEmail.SelectedText = ""
-        Me.txtStudentEmail.ShadowDecoration.Parent = Me.txtStudentEmail
-        Me.txtStudentEmail.Size = New System.Drawing.Size(290, 30)
-        Me.txtStudentEmail.TabIndex = 7
+        Me.btnDeleteBook.BorderRadius = 15
+        Me.btnDeleteBook.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.btnDeleteBook.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.btnDeleteBook.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.btnDeleteBook.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.btnDeleteBook.FillColor = System.Drawing.Color.Red
+        Me.btnDeleteBook.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnDeleteBook.ForeColor = System.Drawing.Color.White
+        Me.btnDeleteBook.Location = New System.Drawing.Point(57, 658)
+        Me.btnDeleteBook.Name = "btnDeleteBook"
+        Me.btnDeleteBook.Size = New System.Drawing.Size(150, 40)
+        Me.btnDeleteBook.TabIndex = 14
+        Me.btnDeleteBook.Text = "Delete Book"
         '
-        'lblStudentContact
+        'btnUpdateBook
         '
-        Me.lblStudentContact.AutoSize = True
-        Me.lblStudentContact.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblStudentContact.Location = New System.Drawing.Point(15, 275)
-        Me.lblStudentContact.Name = "lblStudentContact"
-        Me.lblStudentContact.Size = New System.Drawing.Size(109, 17)
-        Me.lblStudentContact.TabIndex = 8
-        Me.lblStudentContact.Text = "Contact Number"
+        Me.btnUpdateBook.BorderRadius = 15
+        Me.btnUpdateBook.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.btnUpdateBook.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.btnUpdateBook.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.btnUpdateBook.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.btnUpdateBook.FillColor = System.Drawing.Color.DarkGreen
+        Me.btnUpdateBook.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnUpdateBook.ForeColor = System.Drawing.Color.White
+        Me.btnUpdateBook.Location = New System.Drawing.Point(57, 612)
+        Me.btnUpdateBook.Name = "btnUpdateBook"
+        Me.btnUpdateBook.Size = New System.Drawing.Size(150, 40)
+        Me.btnUpdateBook.TabIndex = 13
+        Me.btnUpdateBook.Text = "Update Book"
         '
-        'txtStudentContact
+        'txtCopies
         '
-        Me.txtStudentContact.Cursor = System.Windows.Forms.Cursors.IBeam
-        Me.txtStudentContact.DefaultText = ""
-        Me.txtStudentContact.DisabledState.Parent = Me.txtStudentContact
-        Me.txtStudentContact.FocusedState.Parent = Me.txtStudentContact
-        Me.txtStudentContact.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.txtStudentContact.HoverState.Parent = Me.txtStudentContact
-        Me.txtStudentContact.Location = New System.Drawing.Point(15, 295)
-        Me.txtStudentContact.Margin = New System.Windows.Forms.Padding(4, 3, 4, 3)
-        Me.txtStudentContact.Name = "txtStudentContact"
-        Me.txtStudentContact.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
-        Me.txtStudentContact.PlaceholderText = ""
-        Me.txtStudentContact.SelectedText = ""
-        Me.txtStudentContact.ShadowDecoration.Parent = Me.txtStudentContact
-        Me.txtStudentContact.Size = New System.Drawing.Size(290, 30)
-        Me.txtStudentContact.TabIndex = 9
+        Me.txtCopies.BorderColor = System.Drawing.Color.Silver
+        Me.txtCopies.BorderRadius = 8
+        Me.txtCopies.BorderThickness = 2
+        Me.txtCopies.Cursor = System.Windows.Forms.Cursors.IBeam
+        Me.txtCopies.DefaultText = ""
+        Me.txtCopies.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
+        Me.txtCopies.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
+        Me.txtCopies.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtCopies.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtCopies.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtCopies.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtCopies.ForeColor = System.Drawing.Color.Black
+        Me.txtCopies.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtCopies.Location = New System.Drawing.Point(57, 493)
+        Me.txtCopies.Name = "txtCopies"
+        Me.txtCopies.PlaceholderText = " Enter Copies"
+        Me.txtCopies.SelectedText = ""
+        Me.txtCopies.Size = New System.Drawing.Size(300, 40)
+        Me.txtCopies.TabIndex = 12
         '
-        'lblStudentCourse
+        'txtBookBarcode
         '
-        Me.lblStudentCourse.AutoSize = True
-        Me.lblStudentCourse.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblStudentCourse.Location = New System.Drawing.Point(15, 340)
-        Me.lblStudentCourse.Name = "lblStudentCourse"
-        Me.lblStudentCourse.Size = New System.Drawing.Size(50, 17)
-        Me.lblStudentCourse.TabIndex = 10
-        Me.lblStudentCourse.Text = "Course"
+        Me.txtBookBarcode.BorderColor = System.Drawing.Color.Silver
+        Me.txtBookBarcode.BorderRadius = 8
+        Me.txtBookBarcode.BorderThickness = 2
+        Me.txtBookBarcode.Cursor = System.Windows.Forms.Cursors.IBeam
+        Me.txtBookBarcode.DefaultText = ""
+        Me.txtBookBarcode.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
+        Me.txtBookBarcode.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
+        Me.txtBookBarcode.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtBookBarcode.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtBookBarcode.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtBookBarcode.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtBookBarcode.ForeColor = System.Drawing.Color.Black
+        Me.txtBookBarcode.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtBookBarcode.Location = New System.Drawing.Point(57, 438)
+        Me.txtBookBarcode.Name = "txtBookBarcode"
+        Me.txtBookBarcode.PlaceholderText = " Enter Barcode"
+        Me.txtBookBarcode.SelectedText = ""
+        Me.txtBookBarcode.Size = New System.Drawing.Size(300, 40)
+        Me.txtBookBarcode.TabIndex = 11
         '
-        'txtStudentCourse
+        'txtCourseCode
         '
-        Me.txtStudentCourse.Cursor = System.Windows.Forms.Cursors.IBeam
-        Me.txtStudentCourse.DefaultText = ""
-        Me.txtStudentCourse.DisabledState.Parent = Me.txtStudentCourse
-        Me.txtStudentCourse.FocusedState.Parent = Me.txtStudentCourse
-        Me.txtStudentCourse.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.txtStudentCourse.HoverState.Parent = Me.txtStudentCourse
-        Me.txtStudentCourse.Location = New System.Drawing.Point(15, 360)
-        Me.txtStudentCourse.Margin = New System.Windows.Forms.Padding(4, 3, 4, 3)
-        Me.txtStudentCourse.Name = "txtStudentCourse"
-        Me.txtStudentCourse.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
-        Me.txtStudentCourse.PlaceholderText = ""
-        Me.txtStudentCourse.SelectedText = ""
-        Me.txtStudentCourse.ShadowDecoration.Parent = Me.txtStudentCourse
-        Me.txtStudentCourse.Size = New System.Drawing.Size(290, 30)
-        Me.txtStudentCourse.TabIndex = 11
+        Me.txtCourseCode.BorderColor = System.Drawing.Color.Silver
+        Me.txtCourseCode.BorderRadius = 8
+        Me.txtCourseCode.BorderThickness = 2
+        Me.txtCourseCode.Cursor = System.Windows.Forms.Cursors.IBeam
+        Me.txtCourseCode.DefaultText = ""
+        Me.txtCourseCode.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
+        Me.txtCourseCode.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
+        Me.txtCourseCode.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtCourseCode.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtCourseCode.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtCourseCode.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtCourseCode.ForeColor = System.Drawing.Color.Black
+        Me.txtCourseCode.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtCourseCode.Location = New System.Drawing.Point(57, 383)
+        Me.txtCourseCode.Name = "txtCourseCode"
+        Me.txtCourseCode.PlaceholderText = " Enter Course Code"
+        Me.txtCourseCode.SelectedText = ""
+        Me.txtCourseCode.Size = New System.Drawing.Size(300, 40)
+        Me.txtCourseCode.TabIndex = 10
         '
-        'btnAddStudent
+        'Guna2HtmlLabel7
         '
-        Me.btnAddStudent.BorderRadius = 5
-        Me.btnAddStudent.CheckedState.Parent = Me.btnAddStudent
-        Me.btnAddStudent.CustomImages.Parent = Me.btnAddStudent
-        Me.btnAddStudent.FillColor = System.Drawing.Color.FromArgb(CType(CType(27, Byte), Integer), CType(CType(58, Byte), Integer), CType(CType(160, Byte), Integer))
-        Me.btnAddStudent.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.btnAddStudent.ForeColor = System.Drawing.Color.White
-        Me.btnAddStudent.HoverState.Parent = Me.btnAddStudent
-        Me.btnAddStudent.Location = New System.Drawing.Point(15, 420)
-        Me.btnAddStudent.Name = "btnAddStudent"
-        Me.btnAddStudent.ShadowDecoration.Parent = Me.btnAddStudent
-        Me.btnAddStudent.Size = New System.Drawing.Size(290, 40)
-        Me.btnAddStudent.TabIndex = 12
-        Me.btnAddStudent.Text = "Add Student"
+        Me.Guna2HtmlLabel7.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2HtmlLabel7.Font = New System.Drawing.Font("Segoe UI", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Guna2HtmlLabel7.ForeColor = System.Drawing.Color.Black
+        Me.Guna2HtmlLabel7.Location = New System.Drawing.Point(458, 117)
+        Me.Guna2HtmlLabel7.Name = "Guna2HtmlLabel7"
+        Me.Guna2HtmlLabel7.Size = New System.Drawing.Size(86, 32)
+        Me.Guna2HtmlLabel7.TabIndex = 9
+        Me.Guna2HtmlLabel7.Text = "Book List"
         '
-        'dgvStudents
+        'Guna2HtmlLabel6
         '
-        Me.dgvStudents.AllowUserToAddRows = False
-        Me.dgvStudents.AllowUserToDeleteRows = False
-        Me.dgvStudents.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill
-        Me.dgvStudents.BackgroundColor = System.Drawing.Color.White
-        Me.dgvStudents.ForeColor = System.Drawing.Color.FromArgb(CType(CType(64, Byte), Integer), CType(CType(64, Byte), Integer), CType(CType(64, Byte), Integer))
-        Me.dgvStudents.GridColor = System.Drawing.Color.FromArgb(CType(CType(230, Byte), Integer), CType(CType(230, Byte), Integer), CType(CType(230, Byte), Integer))
-        Me.dgvStudents.BorderStyle = System.Windows.Forms.BorderStyle.None
-        Me.dgvStudents.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        Me.dgvStudents.Location = New System.Drawing.Point(370, 70)
-        Me.dgvStudents.Name = "dgvStudents"
-        Me.dgvStudents.ReadOnly = True
-        Me.dgvStudents.RowHeadersVisible = False
-        Me.dgvStudents.EnableHeadersVisualStyles = False
-        Me.dgvStudents.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None
-        Me.dgvStudents.ColumnHeadersDefaultCellStyle.BackColor = System.Drawing.Color.FromArgb(CType(CType(27, Byte), Integer), CType(CType(58, Byte), Integer), CType(CType(160, Byte), Integer))
-        Me.dgvStudents.ColumnHeadersDefaultCellStyle.ForeColor = System.Drawing.Color.White
-        Me.dgvStudents.ColumnHeadersDefaultCellStyle.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.dgvStudents.ColumnHeadersDefaultCellStyle.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        Me.dgvStudents.DefaultCellStyle.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(8, Byte), Integer), CType(CType(102, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.dgvStudents.DefaultCellStyle.SelectionForeColor = System.Drawing.Color.White
-        Me.dgvStudents.DefaultCellStyle.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.dgvStudents.DefaultCellStyle.Padding = New System.Windows.Forms.Padding(5, 0, 5, 0)
-        Me.dgvStudents.Size = New System.Drawing.Size(570, 530)
-        Me.dgvStudents.TabIndex = 2
+        Me.Guna2HtmlLabel6.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2HtmlLabel6.Font = New System.Drawing.Font("Segoe UI", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Guna2HtmlLabel6.ForeColor = System.Drawing.Color.Black
+        Me.Guna2HtmlLabel6.Location = New System.Drawing.Point(57, 117)
+        Me.Guna2HtmlLabel6.Name = "Guna2HtmlLabel6"
+        Me.Guna2HtmlLabel6.Size = New System.Drawing.Size(164, 32)
+        Me.Guna2HtmlLabel6.TabIndex = 8
+        Me.Guna2HtmlLabel6.Text = "Book Information"
         '
-        'pnlTransactions
+        'Guna2Separator2
         '
-        Me.pnlTransactions.Controls.Add(Me.lblTransactionsTitle)
-        Me.pnlTransactions.Controls.Add(Me.pnlTransactionsForm)
-        Me.pnlTransactions.Controls.Add(Me.lblTransGridHeader)
-        Me.pnlTransactions.Controls.Add(Me.dgvTransactions)
-        Me.pnlTransactions.Location = New System.Drawing.Point(6, 6)
-        Me.pnlTransactions.Name = "pnlTransactions"
-        Me.pnlTransactions.Size = New System.Drawing.Size(968, 628)
-        Me.pnlTransactions.TabIndex = 3
+        Me.Guna2Separator2.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2Separator2.FillColor = System.Drawing.Color.Silver
+        Me.Guna2Separator2.Location = New System.Drawing.Point(57, 92)
+        Me.Guna2Separator2.Name = "Guna2Separator2"
+        Me.Guna2Separator2.Size = New System.Drawing.Size(988, 19)
+        Me.Guna2Separator2.TabIndex = 7
         '
-        'lblTransactionsTitle
+        'btnAddBook
         '
-        Me.lblTransactionsTitle.AutoSize = True
-        Me.lblTransactionsTitle.Font = New System.Drawing.Font("Segoe UI", 18.0!, System.Drawing.FontStyle.Bold)
-        Me.lblTransactionsTitle.ForeColor = System.Drawing.Color.FromArgb(CType(CType(27, Byte), Integer), CType(CType(58, Byte), Integer), CType(CType(160, Byte), Integer))
-        Me.lblTransactionsTitle.Location = New System.Drawing.Point(24, 20)
-        Me.lblTransactionsTitle.Name = "lblTransactionsTitle"
-        Me.lblTransactionsTitle.Size = New System.Drawing.Size(320, 32)
-        Me.lblTransactionsTitle.TabIndex = 0
-        Me.lblTransactionsTitle.Text = "Borrow & Return Processing"
+        Me.btnAddBook.BorderRadius = 15
+        Me.btnAddBook.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.btnAddBook.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.btnAddBook.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.btnAddBook.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.btnAddBook.FillColor = System.Drawing.Color.FromArgb(CType(CType(37, Byte), Integer), CType(CType(99, Byte), Integer), CType(CType(235, Byte), Integer))
+        Me.btnAddBook.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnAddBook.ForeColor = System.Drawing.Color.White
+        Me.btnAddBook.Location = New System.Drawing.Point(57, 566)
+        Me.btnAddBook.Name = "btnAddBook"
+        Me.btnAddBook.Size = New System.Drawing.Size(150, 40)
+        Me.btnAddBook.TabIndex = 5
+        Me.btnAddBook.Text = "Add Book"
         '
-        'pnlTransactionsForm
+        'txtAuthor
         '
-        Me.pnlTransactionsForm.BackColor = System.Drawing.Color.White
-        Me.pnlTransactionsForm.Controls.Add(Me.lblSelectStudent)
-        Me.pnlTransactionsForm.Controls.Add(Me.cmbSelectStudent)
-        Me.pnlTransactionsForm.Controls.Add(Me.lblSelectBookCopy)
-        Me.pnlTransactionsForm.Controls.Add(Me.cmbSelectBookCopy)
-        Me.pnlTransactionsForm.Controls.Add(Me.lblDueDate)
-        Me.pnlTransactionsForm.Controls.Add(Me.dtpDueDate)
-        Me.pnlTransactionsForm.Controls.Add(Me.btnIssueBook)
-        Me.pnlTransactionsForm.Controls.Add(Me.btnReturnBook)
-        Me.pnlTransactionsForm.Location = New System.Drawing.Point(30, 70)
-        Me.pnlTransactionsForm.Name = "pnlTransactionsForm"
-        Me.pnlTransactionsForm.Size = New System.Drawing.Size(320, 530)
-        Me.pnlTransactionsForm.TabIndex = 1
+        Me.txtAuthor.BorderColor = System.Drawing.Color.Silver
+        Me.txtAuthor.BorderRadius = 8
+        Me.txtAuthor.BorderThickness = 2
+        Me.txtAuthor.Cursor = System.Windows.Forms.Cursors.IBeam
+        Me.txtAuthor.DefaultText = ""
+        Me.txtAuthor.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
+        Me.txtAuthor.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
+        Me.txtAuthor.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtAuthor.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtAuthor.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtAuthor.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtAuthor.ForeColor = System.Drawing.Color.Black
+        Me.txtAuthor.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtAuthor.Location = New System.Drawing.Point(57, 326)
+        Me.txtAuthor.Name = "txtAuthor"
+        Me.txtAuthor.PlaceholderText = " Enter Author"
+        Me.txtAuthor.SelectedText = ""
+        Me.txtAuthor.Size = New System.Drawing.Size(300, 40)
+        Me.txtAuthor.TabIndex = 4
         '
-        'lblSelectStudent
+        'txtEdition
         '
-        Me.lblSelectStudent.AutoSize = True
-        Me.lblSelectStudent.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblSelectStudent.Location = New System.Drawing.Point(15, 20)
-        Me.lblSelectStudent.Name = "lblSelectStudent"
-        Me.lblSelectStudent.Size = New System.Drawing.Size(95, 17)
-        Me.lblSelectStudent.TabIndex = 0
-        Me.lblSelectStudent.Text = "Select Student"
+        Me.txtEdition.BorderColor = System.Drawing.Color.Silver
+        Me.txtEdition.BorderRadius = 8
+        Me.txtEdition.BorderThickness = 2
+        Me.txtEdition.Cursor = System.Windows.Forms.Cursors.IBeam
+        Me.txtEdition.DefaultText = ""
+        Me.txtEdition.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
+        Me.txtEdition.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
+        Me.txtEdition.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtEdition.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtEdition.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtEdition.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtEdition.ForeColor = System.Drawing.Color.Black
+        Me.txtEdition.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtEdition.Location = New System.Drawing.Point(57, 271)
+        Me.txtEdition.Name = "txtEdition"
+        Me.txtEdition.PlaceholderText = "Enter Edition"
+        Me.txtEdition.SelectedText = ""
+        Me.txtEdition.Size = New System.Drawing.Size(300, 40)
+        Me.txtEdition.TabIndex = 3
         '
-        'cmbSelectStudent
+        'txtCopyright
         '
-        Me.cmbSelectStudent.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
-        Me.cmbSelectStudent.Font = New System.Drawing.Font("Segoe UI", 9.5!)
-        Me.cmbSelectStudent.Location = New System.Drawing.Point(15, 45)
-        Me.cmbSelectStudent.Name = "cmbSelectStudent"
-        Me.cmbSelectStudent.Size = New System.Drawing.Size(290, 25)
-        Me.cmbSelectStudent.TabIndex = 1
+        Me.txtCopyright.BorderColor = System.Drawing.Color.Silver
+        Me.txtCopyright.BorderRadius = 8
+        Me.txtCopyright.BorderThickness = 2
+        Me.txtCopyright.Cursor = System.Windows.Forms.Cursors.IBeam
+        Me.txtCopyright.DefaultText = ""
+        Me.txtCopyright.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
+        Me.txtCopyright.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
+        Me.txtCopyright.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtCopyright.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtCopyright.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtCopyright.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtCopyright.ForeColor = System.Drawing.Color.Black
+        Me.txtCopyright.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtCopyright.Location = New System.Drawing.Point(57, 217)
+        Me.txtCopyright.Name = "txtCopyright"
+        Me.txtCopyright.PlaceholderText = "Enter Copyright"
+        Me.txtCopyright.SelectedText = ""
+        Me.txtCopyright.Size = New System.Drawing.Size(300, 40)
+        Me.txtCopyright.TabIndex = 2
         '
-        'lblSelectBookCopy
+        'txtBookTitle
         '
-        Me.lblSelectBookCopy.AutoSize = True
-        Me.lblSelectBookCopy.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblSelectBookCopy.Location = New System.Drawing.Point(15, 100)
-        Me.lblSelectBookCopy.Name = "lblSelectBookCopy"
-        Me.lblSelectBookCopy.Size = New System.Drawing.Size(171, 17)
-        Me.lblSelectBookCopy.TabIndex = 2
-        Me.lblSelectBookCopy.Text = "Select Available Book Copy"
+        Me.txtBookTitle.BorderColor = System.Drawing.Color.Silver
+        Me.txtBookTitle.BorderRadius = 8
+        Me.txtBookTitle.BorderThickness = 2
+        Me.txtBookTitle.Cursor = System.Windows.Forms.Cursors.IBeam
+        Me.txtBookTitle.DefaultText = ""
+        Me.txtBookTitle.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
+        Me.txtBookTitle.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
+        Me.txtBookTitle.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtBookTitle.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtBookTitle.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtBookTitle.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtBookTitle.ForeColor = System.Drawing.Color.Black
+        Me.txtBookTitle.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtBookTitle.Location = New System.Drawing.Point(57, 164)
+        Me.txtBookTitle.Name = "txtBookTitle"
+        Me.txtBookTitle.PlaceholderText = "Enter Book Title"
+        Me.txtBookTitle.SelectedText = ""
+        Me.txtBookTitle.Size = New System.Drawing.Size(300, 40)
+        Me.txtBookTitle.TabIndex = 1
         '
-        'cmbSelectBookCopy
+        'Guna2HtmlLabel5
         '
-        Me.cmbSelectBookCopy.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
-        Me.cmbSelectBookCopy.Font = New System.Drawing.Font("Segoe UI", 9.5!)
-        Me.cmbSelectBookCopy.Location = New System.Drawing.Point(15, 125)
-        Me.cmbSelectBookCopy.Name = "cmbSelectBookCopy"
-        Me.cmbSelectBookCopy.Size = New System.Drawing.Size(290, 25)
-        Me.cmbSelectBookCopy.TabIndex = 3
+        Me.Guna2HtmlLabel5.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2HtmlLabel5.Font = New System.Drawing.Font("Segoe UI", 24.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Guna2HtmlLabel5.ForeColor = System.Drawing.Color.Black
+        Me.Guna2HtmlLabel5.Location = New System.Drawing.Point(57, 27)
+        Me.Guna2HtmlLabel5.Name = "Guna2HtmlLabel5"
+        Me.Guna2HtmlLabel5.Size = New System.Drawing.Size(96, 47)
+        Me.Guna2HtmlLabel5.TabIndex = 0
+        Me.Guna2HtmlLabel5.Text = "Books"
         '
-        'lblDueDate
+        'Guna2Separator3
         '
-        Me.lblDueDate.AutoSize = True
-        Me.lblDueDate.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblDueDate.Location = New System.Drawing.Point(15, 180)
-        Me.lblDueDate.Name = "lblDueDate"
-        Me.lblDueDate.Size = New System.Drawing.Size(64, 17)
-        Me.lblDueDate.TabIndex = 4
-        Me.lblDueDate.Text = "Due Date"
+        Me.Guna2Separator3.Location = New System.Drawing.Point(384, 61)
+        Me.Guna2Separator3.Name = "Guna2Separator3"
+        Me.Guna2Separator3.Size = New System.Drawing.Size(988, 29)
+        Me.Guna2Separator3.TabIndex = 10
+        '
+        'pnlMembersPage
+        '
+        Me.pnlMembersPage.BackColor = System.Drawing.Color.White
+        Me.pnlMembersPage.Controls.Add(Me.dgvMembers)
+        Me.pnlMembersPage.Controls.Add(Me.Guna2Panel2)
+        Me.pnlMembersPage.Controls.Add(Me.btnDeleteMember)
+        Me.pnlMembersPage.Controls.Add(Me.btnUpdateMember)
+        Me.pnlMembersPage.Controls.Add(Me.txtContactNo)
+        Me.pnlMembersPage.Controls.Add(Me.Guna2HtmlLabel8)
+        Me.pnlMembersPage.Controls.Add(Me.Guna2HtmlLabel9)
+        Me.pnlMembersPage.Controls.Add(Me.Guna2Separator4)
+        Me.pnlMembersPage.Controls.Add(Me.btnAddMember)
+        Me.pnlMembersPage.Controls.Add(Me.txtYearLevel)
+        Me.pnlMembersPage.Controls.Add(Me.txtCourse)
+        Me.pnlMembersPage.Controls.Add(Me.txtFullName)
+        Me.pnlMembersPage.Controls.Add(Me.txtStudentID)
+        Me.pnlMembersPage.Controls.Add(Me.Guna2HtmlLabel10)
+        Me.pnlMembersPage.FillColor = System.Drawing.Color.White
+        Me.pnlMembersPage.Location = New System.Drawing.Point(327, 0)
+        Me.pnlMembersPage.Name = "pnlMembersPage"
+        Me.pnlMembersPage.Size = New System.Drawing.Size(1135, 881)
+        Me.pnlMembersPage.TabIndex = 19
+        Me.pnlMembersPage.Visible = False
+        '
+        'dgvMembers
+        '
+        Me.dgvMembers.AllowUserToAddRows = False
+        DataGridViewCellStyle43.BackColor = System.Drawing.Color.White
+        Me.dgvMembers.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle43
+        Me.dgvMembers.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        DataGridViewCellStyle44.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle44.BackColor = System.Drawing.Color.FromArgb(CType(CType(100, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(255, Byte), Integer))
+        DataGridViewCellStyle44.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle44.ForeColor = System.Drawing.Color.White
+        DataGridViewCellStyle44.SelectionBackColor = System.Drawing.SystemColors.Highlight
+        DataGridViewCellStyle44.SelectionForeColor = System.Drawing.SystemColors.HighlightText
+        DataGridViewCellStyle44.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.dgvMembers.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle44
+        Me.dgvMembers.ColumnHeadersHeight = 4
+        Me.dgvMembers.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing
+        Me.dgvMembers.Columns.AddRange(New System.Windows.Forms.DataGridViewColumn() {Me.colMemberStudentID, Me.colMemberName, Me.colMemberCourse, Me.colMemberYear, Me.colMemberContact})
+        DataGridViewCellStyle45.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle45.BackColor = System.Drawing.Color.White
+        DataGridViewCellStyle45.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle45.ForeColor = System.Drawing.Color.Chartreuse
+        DataGridViewCellStyle45.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
+        DataGridViewCellStyle45.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(71, Byte), Integer), CType(CType(69, Byte), Integer), CType(CType(94, Byte), Integer))
+        DataGridViewCellStyle45.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.dgvMembers.DefaultCellStyle = DataGridViewCellStyle45
+        Me.dgvMembers.GridColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.dgvMembers.Location = New System.Drawing.Point(458, 155)
+        Me.dgvMembers.Name = "dgvMembers"
+        Me.dgvMembers.ReadOnly = True
+        Me.dgvMembers.RowHeadersVisible = False
+        Me.dgvMembers.Size = New System.Drawing.Size(587, 378)
+        Me.dgvMembers.TabIndex = 6
+        Me.dgvMembers.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White
+        Me.dgvMembers.ThemeStyle.HeaderStyle.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.dgvMembers.ThemeStyle.HeaderStyle.Height = 4
+        Me.dgvMembers.ThemeStyle.ReadOnly = True
+        Me.dgvMembers.ThemeStyle.RowsStyle.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.dgvMembers.ThemeStyle.RowsStyle.ForeColor = System.Drawing.Color.Chartreuse
+        '
+        'colMemberStudentID
+        '
+        Me.colMemberStudentID.HeaderText = "Student ID"
+        Me.colMemberStudentID.Name = "colMemberStudentID"
+        Me.colMemberStudentID.ReadOnly = True
+        '
+        'colMemberName
+        '
+        Me.colMemberName.HeaderText = "Full Name"
+        Me.colMemberName.Name = "colMemberName"
+        Me.colMemberName.ReadOnly = True
+        '
+        'colMemberCourse
+        '
+        Me.colMemberCourse.HeaderText = "Course"
+        Me.colMemberCourse.Name = "colMemberCourse"
+        Me.colMemberCourse.ReadOnly = True
+        '
+        'colMemberYear
+        '
+        Me.colMemberYear.HeaderText = "Year Level"
+        Me.colMemberYear.Name = "colMemberYear"
+        Me.colMemberYear.ReadOnly = True
+        '
+        'colMemberContact
+        '
+        Me.colMemberContact.HeaderText = "Contact No"
+        Me.colMemberContact.Name = "colMemberContact"
+        Me.colMemberContact.ReadOnly = True
+        '
+        'Guna2Panel2
+        '
+        Me.Guna2Panel2.BackgroundImage = Global.LibrarySystem.My.Resources.Resources.icct_logo
+        Me.Guna2Panel2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.Guna2Panel2.Location = New System.Drawing.Point(880, 12)
+        Me.Guna2Panel2.Name = "Guna2Panel2"
+        Me.Guna2Panel2.Size = New System.Drawing.Size(165, 74)
+        Me.Guna2Panel2.TabIndex = 15
+        '
+        'btnDeleteMember
+        '
+        Me.btnDeleteMember.BorderRadius = 15
+        Me.btnDeleteMember.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.btnDeleteMember.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.btnDeleteMember.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.btnDeleteMember.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.btnDeleteMember.FillColor = System.Drawing.Color.Red
+        Me.btnDeleteMember.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnDeleteMember.ForeColor = System.Drawing.Color.White
+        Me.btnDeleteMember.Location = New System.Drawing.Point(57, 539)
+        Me.btnDeleteMember.Name = "btnDeleteMember"
+        Me.btnDeleteMember.Size = New System.Drawing.Size(150, 40)
+        Me.btnDeleteMember.TabIndex = 14
+        Me.btnDeleteMember.Text = "Delete Member"
+        '
+        'btnUpdateMember
+        '
+        Me.btnUpdateMember.BorderRadius = 15
+        Me.btnUpdateMember.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.btnUpdateMember.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.btnUpdateMember.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.btnUpdateMember.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.btnUpdateMember.FillColor = System.Drawing.Color.DarkGreen
+        Me.btnUpdateMember.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnUpdateMember.ForeColor = System.Drawing.Color.White
+        Me.btnUpdateMember.Location = New System.Drawing.Point(57, 493)
+        Me.btnUpdateMember.Name = "btnUpdateMember"
+        Me.btnUpdateMember.Size = New System.Drawing.Size(150, 40)
+        Me.btnUpdateMember.TabIndex = 13
+        Me.btnUpdateMember.Text = "Update Member"
+        '
+        'txtContactNo
+        '
+        Me.txtContactNo.BorderColor = System.Drawing.Color.Silver
+        Me.txtContactNo.BorderRadius = 8
+        Me.txtContactNo.BorderThickness = 2
+        Me.txtContactNo.Cursor = System.Windows.Forms.Cursors.IBeam
+        Me.txtContactNo.DefaultText = ""
+        Me.txtContactNo.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
+        Me.txtContactNo.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
+        Me.txtContactNo.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtContactNo.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtContactNo.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtContactNo.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtContactNo.ForeColor = System.Drawing.Color.Black
+        Me.txtContactNo.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtContactNo.Location = New System.Drawing.Point(57, 383)
+        Me.txtContactNo.Name = "txtContactNo"
+        Me.txtContactNo.PlaceholderText = "Contact No"
+        Me.txtContactNo.SelectedText = ""
+        Me.txtContactNo.Size = New System.Drawing.Size(300, 40)
+        Me.txtContactNo.TabIndex = 10
+        '
+        'Guna2HtmlLabel8
+        '
+        Me.Guna2HtmlLabel8.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2HtmlLabel8.Font = New System.Drawing.Font("Segoe UI", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Guna2HtmlLabel8.ForeColor = System.Drawing.Color.Black
+        Me.Guna2HtmlLabel8.Location = New System.Drawing.Point(458, 117)
+        Me.Guna2HtmlLabel8.Name = "Guna2HtmlLabel8"
+        Me.Guna2HtmlLabel8.Size = New System.Drawing.Size(118, 32)
+        Me.Guna2HtmlLabel8.TabIndex = 9
+        Me.Guna2HtmlLabel8.Text = "Member List"
+        '
+        'Guna2HtmlLabel9
+        '
+        Me.Guna2HtmlLabel9.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2HtmlLabel9.Font = New System.Drawing.Font("Segoe UI", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Guna2HtmlLabel9.ForeColor = System.Drawing.Color.Black
+        Me.Guna2HtmlLabel9.Location = New System.Drawing.Point(57, 117)
+        Me.Guna2HtmlLabel9.Name = "Guna2HtmlLabel9"
+        Me.Guna2HtmlLabel9.Size = New System.Drawing.Size(196, 32)
+        Me.Guna2HtmlLabel9.TabIndex = 8
+        Me.Guna2HtmlLabel9.Text = "Member Information"
+        '
+        'Guna2Separator4
+        '
+        Me.Guna2Separator4.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2Separator4.FillColor = System.Drawing.Color.Silver
+        Me.Guna2Separator4.Location = New System.Drawing.Point(57, 92)
+        Me.Guna2Separator4.Name = "Guna2Separator4"
+        Me.Guna2Separator4.Size = New System.Drawing.Size(988, 19)
+        Me.Guna2Separator4.TabIndex = 7
+        '
+        'btnAddMember
+        '
+        Me.btnAddMember.BorderRadius = 15
+        Me.btnAddMember.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.btnAddMember.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.btnAddMember.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.btnAddMember.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.btnAddMember.FillColor = System.Drawing.Color.FromArgb(CType(CType(37, Byte), Integer), CType(CType(99, Byte), Integer), CType(CType(235, Byte), Integer))
+        Me.btnAddMember.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnAddMember.ForeColor = System.Drawing.Color.White
+        Me.btnAddMember.Location = New System.Drawing.Point(57, 447)
+        Me.btnAddMember.Name = "btnAddMember"
+        Me.btnAddMember.Size = New System.Drawing.Size(150, 40)
+        Me.btnAddMember.TabIndex = 5
+        Me.btnAddMember.Text = "Add Member"
+        '
+        'txtYearLevel
+        '
+        Me.txtYearLevel.BorderColor = System.Drawing.Color.Silver
+        Me.txtYearLevel.BorderRadius = 8
+        Me.txtYearLevel.BorderThickness = 2
+        Me.txtYearLevel.Cursor = System.Windows.Forms.Cursors.IBeam
+        Me.txtYearLevel.DefaultText = ""
+        Me.txtYearLevel.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
+        Me.txtYearLevel.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
+        Me.txtYearLevel.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtYearLevel.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtYearLevel.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtYearLevel.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtYearLevel.ForeColor = System.Drawing.Color.Black
+        Me.txtYearLevel.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtYearLevel.Location = New System.Drawing.Point(57, 326)
+        Me.txtYearLevel.Name = "txtYearLevel"
+        Me.txtYearLevel.PlaceholderText = " Year Level"
+        Me.txtYearLevel.SelectedText = ""
+        Me.txtYearLevel.Size = New System.Drawing.Size(300, 40)
+        Me.txtYearLevel.TabIndex = 4
+        '
+        'txtCourse
+        '
+        Me.txtCourse.BorderColor = System.Drawing.Color.Silver
+        Me.txtCourse.BorderRadius = 8
+        Me.txtCourse.BorderThickness = 2
+        Me.txtCourse.Cursor = System.Windows.Forms.Cursors.IBeam
+        Me.txtCourse.DefaultText = ""
+        Me.txtCourse.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
+        Me.txtCourse.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
+        Me.txtCourse.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtCourse.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtCourse.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtCourse.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtCourse.ForeColor = System.Drawing.Color.Black
+        Me.txtCourse.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtCourse.Location = New System.Drawing.Point(57, 271)
+        Me.txtCourse.Name = "txtCourse"
+        Me.txtCourse.PlaceholderText = "Course "
+        Me.txtCourse.SelectedText = ""
+        Me.txtCourse.Size = New System.Drawing.Size(300, 40)
+        Me.txtCourse.TabIndex = 3
+        '
+        'txtFullName
+        '
+        Me.txtFullName.BorderColor = System.Drawing.Color.Silver
+        Me.txtFullName.BorderRadius = 8
+        Me.txtFullName.BorderThickness = 2
+        Me.txtFullName.Cursor = System.Windows.Forms.Cursors.IBeam
+        Me.txtFullName.DefaultText = ""
+        Me.txtFullName.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
+        Me.txtFullName.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
+        Me.txtFullName.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtFullName.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtFullName.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtFullName.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtFullName.ForeColor = System.Drawing.Color.Black
+        Me.txtFullName.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtFullName.Location = New System.Drawing.Point(57, 217)
+        Me.txtFullName.Name = "txtFullName"
+        Me.txtFullName.PlaceholderText = " Full Name (ex. Juan Dela Cruz)"
+        Me.txtFullName.SelectedText = ""
+        Me.txtFullName.Size = New System.Drawing.Size(300, 40)
+        Me.txtFullName.TabIndex = 2
+        '
+        'txtStudentID
+        '
+        Me.txtStudentID.BorderColor = System.Drawing.Color.Silver
+        Me.txtStudentID.BorderRadius = 8
+        Me.txtStudentID.BorderThickness = 2
+        Me.txtStudentID.Cursor = System.Windows.Forms.Cursors.IBeam
+        Me.txtStudentID.DefaultText = ""
+        Me.txtStudentID.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
+        Me.txtStudentID.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
+        Me.txtStudentID.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtStudentID.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtStudentID.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtStudentID.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtStudentID.ForeColor = System.Drawing.Color.Black
+        Me.txtStudentID.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtStudentID.Location = New System.Drawing.Point(57, 164)
+        Me.txtStudentID.Name = "txtStudentID"
+        Me.txtStudentID.PlaceholderText = "Student ID "
+        Me.txtStudentID.SelectedText = ""
+        Me.txtStudentID.Size = New System.Drawing.Size(300, 40)
+        Me.txtStudentID.TabIndex = 1
+        '
+        'Guna2HtmlLabel10
+        '
+        Me.Guna2HtmlLabel10.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2HtmlLabel10.Font = New System.Drawing.Font("Segoe UI", 24.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Guna2HtmlLabel10.ForeColor = System.Drawing.Color.Black
+        Me.Guna2HtmlLabel10.Location = New System.Drawing.Point(57, 27)
+        Me.Guna2HtmlLabel10.Name = "Guna2HtmlLabel10"
+        Me.Guna2HtmlLabel10.Size = New System.Drawing.Size(144, 47)
+        Me.Guna2HtmlLabel10.TabIndex = 0
+        Me.Guna2HtmlLabel10.Text = "Members"
+        '
+        'pnlBorrowBooksPage
+        '
+        Me.pnlBorrowBooksPage.BackColor = System.Drawing.Color.White
+        Me.pnlBorrowBooksPage.Controls.Add(Me.lblDueDate)
+        Me.pnlBorrowBooksPage.Controls.Add(Me.lblBorrowDate)
+        Me.pnlBorrowBooksPage.Controls.Add(Me.dtpDueDate)
+        Me.pnlBorrowBooksPage.Controls.Add(Me.dtpBorrowDate)
+        Me.pnlBorrowBooksPage.Controls.Add(Me.dgvBorrowBooks)
+        Me.pnlBorrowBooksPage.Controls.Add(Me.Guna2Panel4)
+        Me.pnlBorrowBooksPage.Controls.Add(Me.Guna2HtmlLabel11)
+        Me.pnlBorrowBooksPage.Controls.Add(Me.Guna2HtmlLabel12)
+        Me.pnlBorrowBooksPage.Controls.Add(Me.Guna2Separator5)
+        Me.pnlBorrowBooksPage.Controls.Add(Me.btnBorrowBook)
+        Me.pnlBorrowBooksPage.Controls.Add(Me.txtBorrowBarcode)
+        Me.pnlBorrowBooksPage.Controls.Add(Me.txtBorrowStudentID)
+        Me.pnlBorrowBooksPage.Controls.Add(Me.Guna2HtmlLabel13)
+        Me.pnlBorrowBooksPage.FillColor = System.Drawing.Color.White
+        Me.pnlBorrowBooksPage.Location = New System.Drawing.Point(327, 0)
+        Me.pnlBorrowBooksPage.Name = "pnlBorrowBooksPage"
+        Me.pnlBorrowBooksPage.Size = New System.Drawing.Size(1135, 885)
+        Me.pnlBorrowBooksPage.TabIndex = 21
+        Me.pnlBorrowBooksPage.Visible = False
+        '
+        'dgvBorrowBooks
+        '
+        Me.dgvBorrowBooks.AllowUserToAddRows = False
+        DataGridViewCellStyle46.BackColor = System.Drawing.Color.White
+        Me.dgvBorrowBooks.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle46
+        Me.dgvBorrowBooks.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        DataGridViewCellStyle47.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle47.BackColor = System.Drawing.Color.FromArgb(CType(CType(100, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(255, Byte), Integer))
+        DataGridViewCellStyle47.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle47.ForeColor = System.Drawing.Color.White
+        DataGridViewCellStyle47.SelectionBackColor = System.Drawing.SystemColors.Highlight
+        DataGridViewCellStyle47.SelectionForeColor = System.Drawing.SystemColors.HighlightText
+        DataGridViewCellStyle47.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.dgvBorrowBooks.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle47
+        Me.dgvBorrowBooks.ColumnHeadersHeight = 4
+        Me.dgvBorrowBooks.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing
+        Me.dgvBorrowBooks.Columns.AddRange(New System.Windows.Forms.DataGridViewColumn() {Me.colBorrowStudentID, Me.colBorrowStudentName, Me.colBorrowBookTitle, Me.colBorrowBarcode, Me.colBorrowDate, Me.colBorrowDueDate, Me.colBorrowStatus})
+        DataGridViewCellStyle48.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle48.BackColor = System.Drawing.Color.White
+        DataGridViewCellStyle48.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle48.ForeColor = System.Drawing.Color.Chartreuse
+        DataGridViewCellStyle48.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
+        DataGridViewCellStyle48.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(71, Byte), Integer), CType(CType(69, Byte), Integer), CType(CType(94, Byte), Integer))
+        DataGridViewCellStyle48.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.dgvBorrowBooks.DefaultCellStyle = DataGridViewCellStyle48
+        Me.dgvBorrowBooks.GridColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.dgvBorrowBooks.Location = New System.Drawing.Point(458, 155)
+        Me.dgvBorrowBooks.Name = "dgvBorrowBooks"
+        Me.dgvBorrowBooks.ReadOnly = True
+        Me.dgvBorrowBooks.RowHeadersVisible = False
+        Me.dgvBorrowBooks.Size = New System.Drawing.Size(587, 378)
+        Me.dgvBorrowBooks.TabIndex = 6
+        Me.dgvBorrowBooks.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White
+        Me.dgvBorrowBooks.ThemeStyle.HeaderStyle.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.dgvBorrowBooks.ThemeStyle.HeaderStyle.Height = 4
+        Me.dgvBorrowBooks.ThemeStyle.ReadOnly = True
+        Me.dgvBorrowBooks.ThemeStyle.RowsStyle.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.dgvBorrowBooks.ThemeStyle.RowsStyle.ForeColor = System.Drawing.Color.Chartreuse
+        '
+        'colBorrowStudentID
+        '
+        Me.colBorrowStudentID.HeaderText = "Student ID"
+        Me.colBorrowStudentID.Name = "colBorrowStudentID"
+        Me.colBorrowStudentID.ReadOnly = True
+        '
+        'colBorrowStudentName
+        '
+        Me.colBorrowStudentName.HeaderText = "Student Name"
+        Me.colBorrowStudentName.Name = "colBorrowStudentName"
+        Me.colBorrowStudentName.ReadOnly = True
+        '
+        'colBorrowBookTitle
+        '
+        Me.colBorrowBookTitle.HeaderText = "Book Title"
+        Me.colBorrowBookTitle.Name = "colBorrowBookTitle"
+        Me.colBorrowBookTitle.ReadOnly = True
+        '
+        'colBorrowBarcode
+        '
+        Me.colBorrowBarcode.HeaderText = "Barcode"
+        Me.colBorrowBarcode.Name = "colBorrowBarcode"
+        Me.colBorrowBarcode.ReadOnly = True
+        '
+        'colBorrowDate
+        '
+        Me.colBorrowDate.HeaderText = "Borrow Date"
+        Me.colBorrowDate.Name = "colBorrowDate"
+        Me.colBorrowDate.ReadOnly = True
+        '
+        'colBorrowDueDate
+        '
+        Me.colBorrowDueDate.HeaderText = "Due Date"
+        Me.colBorrowDueDate.Name = "colBorrowDueDate"
+        Me.colBorrowDueDate.ReadOnly = True
+        '
+        'colBorrowStatus
+        '
+        Me.colBorrowStatus.HeaderText = "Status"
+        Me.colBorrowStatus.Name = "colBorrowStatus"
+        Me.colBorrowStatus.ReadOnly = True
+        '
+        'Guna2Panel4
+        '
+        Me.Guna2Panel4.BackgroundImage = Global.LibrarySystem.My.Resources.Resources.icct_logo
+        Me.Guna2Panel4.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.Guna2Panel4.Location = New System.Drawing.Point(880, 12)
+        Me.Guna2Panel4.Name = "Guna2Panel4"
+        Me.Guna2Panel4.Size = New System.Drawing.Size(165, 74)
+        Me.Guna2Panel4.TabIndex = 15
+        '
+        'Guna2HtmlLabel11
+        '
+        Me.Guna2HtmlLabel11.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2HtmlLabel11.Font = New System.Drawing.Font("Segoe UI", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Guna2HtmlLabel11.ForeColor = System.Drawing.Color.Black
+        Me.Guna2HtmlLabel11.Location = New System.Drawing.Point(458, 117)
+        Me.Guna2HtmlLabel11.Name = "Guna2HtmlLabel11"
+        Me.Guna2HtmlLabel11.Size = New System.Drawing.Size(105, 32)
+        Me.Guna2HtmlLabel11.TabIndex = 9
+        Me.Guna2HtmlLabel11.Text = "Borrow List"
+        '
+        'Guna2HtmlLabel12
+        '
+        Me.Guna2HtmlLabel12.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2HtmlLabel12.Font = New System.Drawing.Font("Segoe UI", 15.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Guna2HtmlLabel12.ForeColor = System.Drawing.Color.Black
+        Me.Guna2HtmlLabel12.Location = New System.Drawing.Point(57, 117)
+        Me.Guna2HtmlLabel12.Name = "Guna2HtmlLabel12"
+        Me.Guna2HtmlLabel12.Size = New System.Drawing.Size(183, 32)
+        Me.Guna2HtmlLabel12.TabIndex = 8
+        Me.Guna2HtmlLabel12.Text = "Borrow Information"
+        '
+        'Guna2Separator5
+        '
+        Me.Guna2Separator5.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2Separator5.FillColor = System.Drawing.Color.Silver
+        Me.Guna2Separator5.Location = New System.Drawing.Point(57, 92)
+        Me.Guna2Separator5.Name = "Guna2Separator5"
+        Me.Guna2Separator5.Size = New System.Drawing.Size(988, 19)
+        Me.Guna2Separator5.TabIndex = 7
+        '
+        'btnBorrowBook
+        '
+        Me.btnBorrowBook.BorderRadius = 15
+        Me.btnBorrowBook.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.btnBorrowBook.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.btnBorrowBook.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.btnBorrowBook.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.btnBorrowBook.FillColor = System.Drawing.Color.FromArgb(CType(CType(37, Byte), Integer), CType(CType(99, Byte), Integer), CType(CType(235, Byte), Integer))
+        Me.btnBorrowBook.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnBorrowBook.ForeColor = System.Drawing.Color.White
+        Me.btnBorrowBook.Location = New System.Drawing.Point(57, 438)
+        Me.btnBorrowBook.Name = "btnBorrowBook"
+        Me.btnBorrowBook.Size = New System.Drawing.Size(150, 40)
+        Me.btnBorrowBook.TabIndex = 5
+        Me.btnBorrowBook.Text = "Borrow Book"
+        '
+        'txtBorrowBarcode
+        '
+        Me.txtBorrowBarcode.BorderColor = System.Drawing.Color.Silver
+        Me.txtBorrowBarcode.BorderRadius = 8
+        Me.txtBorrowBarcode.BorderThickness = 2
+        Me.txtBorrowBarcode.Cursor = System.Windows.Forms.Cursors.IBeam
+        Me.txtBorrowBarcode.DefaultText = ""
+        Me.txtBorrowBarcode.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
+        Me.txtBorrowBarcode.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
+        Me.txtBorrowBarcode.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtBorrowBarcode.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtBorrowBarcode.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtBorrowBarcode.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtBorrowBarcode.ForeColor = System.Drawing.Color.Black
+        Me.txtBorrowBarcode.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtBorrowBarcode.Location = New System.Drawing.Point(57, 217)
+        Me.txtBorrowBarcode.Name = "txtBorrowBarcode"
+        Me.txtBorrowBarcode.PlaceholderText = "Scan Book Barcode"
+        Me.txtBorrowBarcode.SelectedText = ""
+        Me.txtBorrowBarcode.Size = New System.Drawing.Size(300, 40)
+        Me.txtBorrowBarcode.TabIndex = 2
+        '
+        'txtBorrowStudentID
+        '
+        Me.txtBorrowStudentID.BorderColor = System.Drawing.Color.Silver
+        Me.txtBorrowStudentID.BorderRadius = 8
+        Me.txtBorrowStudentID.BorderThickness = 2
+        Me.txtBorrowStudentID.Cursor = System.Windows.Forms.Cursors.IBeam
+        Me.txtBorrowStudentID.DefaultText = ""
+        Me.txtBorrowStudentID.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
+        Me.txtBorrowStudentID.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
+        Me.txtBorrowStudentID.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtBorrowStudentID.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
+        Me.txtBorrowStudentID.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtBorrowStudentID.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.txtBorrowStudentID.ForeColor = System.Drawing.Color.Black
+        Me.txtBorrowStudentID.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.txtBorrowStudentID.Location = New System.Drawing.Point(57, 164)
+        Me.txtBorrowStudentID.Name = "txtBorrowStudentID"
+        Me.txtBorrowStudentID.PlaceholderText = "Scan or Enter Student ID"
+        Me.txtBorrowStudentID.SelectedText = ""
+        Me.txtBorrowStudentID.Size = New System.Drawing.Size(300, 40)
+        Me.txtBorrowStudentID.TabIndex = 1
+        '
+        'Guna2HtmlLabel13
+        '
+        Me.Guna2HtmlLabel13.BackColor = System.Drawing.Color.Transparent
+        Me.Guna2HtmlLabel13.Font = New System.Drawing.Font("Segoe UI", 24.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Guna2HtmlLabel13.ForeColor = System.Drawing.Color.Black
+        Me.Guna2HtmlLabel13.Location = New System.Drawing.Point(57, 27)
+        Me.Guna2HtmlLabel13.Name = "Guna2HtmlLabel13"
+        Me.Guna2HtmlLabel13.Size = New System.Drawing.Size(218, 47)
+        Me.Guna2HtmlLabel13.TabIndex = 0
+        Me.Guna2HtmlLabel13.Text = "Borrow Books"
+        '
+        'dtpBorrowDate
+        '
+        Me.dtpBorrowDate.Checked = True
+        Me.dtpBorrowDate.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.dtpBorrowDate.Format = System.Windows.Forms.DateTimePickerFormat.[Long]
+        Me.dtpBorrowDate.Location = New System.Drawing.Point(57, 278)
+        Me.dtpBorrowDate.MaxDate = New Date(9998, 12, 31, 0, 0, 0, 0)
+        Me.dtpBorrowDate.MinDate = New Date(1753, 1, 1, 0, 0, 0, 0)
+        Me.dtpBorrowDate.Name = "dtpBorrowDate"
+        Me.dtpBorrowDate.Size = New System.Drawing.Size(300, 36)
+        Me.dtpBorrowDate.TabIndex = 16
+        Me.dtpBorrowDate.Value = New Date(2026, 6, 12, 23, 4, 33, 542)
         '
         'dtpDueDate
         '
-        Me.dtpDueDate.Font = New System.Drawing.Font("Segoe UI", 9.5!)
-        Me.dtpDueDate.Location = New System.Drawing.Point(15, 205)
+        Me.dtpDueDate.Checked = True
+        Me.dtpDueDate.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.dtpDueDate.Format = System.Windows.Forms.DateTimePickerFormat.[Long]
+        Me.dtpDueDate.Location = New System.Drawing.Point(57, 359)
+        Me.dtpDueDate.MaxDate = New Date(9998, 12, 31, 0, 0, 0, 0)
+        Me.dtpDueDate.MinDate = New Date(1753, 1, 1, 0, 0, 0, 0)
         Me.dtpDueDate.Name = "dtpDueDate"
-        Me.dtpDueDate.Size = New System.Drawing.Size(290, 24)
-        Me.dtpDueDate.TabIndex = 5
+        Me.dtpDueDate.Size = New System.Drawing.Size(300, 36)
+        Me.dtpDueDate.TabIndex = 17
+        Me.dtpDueDate.Value = New Date(2026, 6, 12, 23, 4, 33, 542)
         '
-        'btnIssueBook
+        'lblBorrowDate
         '
-        Me.btnIssueBook.BorderRadius = 5
-        Me.btnIssueBook.CheckedState.Parent = Me.btnIssueBook
-        Me.btnIssueBook.CustomImages.Parent = Me.btnIssueBook
-        Me.btnIssueBook.FillColor = System.Drawing.Color.FromArgb(CType(CType(8, Byte), Integer), CType(CType(102, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.btnIssueBook.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.btnIssueBook.ForeColor = System.Drawing.Color.White
-        Me.btnIssueBook.HoverState.Parent = Me.btnIssueBook
-        Me.btnIssueBook.Location = New System.Drawing.Point(15, 260)
-        Me.btnIssueBook.Name = "btnIssueBook"
-        Me.btnIssueBook.ShadowDecoration.Parent = Me.btnIssueBook
-        Me.btnIssueBook.Size = New System.Drawing.Size(290, 40)
-        Me.btnIssueBook.TabIndex = 6
-        Me.btnIssueBook.Text = "Issue / Borrow Book"
+        Me.lblBorrowDate.BackColor = System.Drawing.Color.Transparent
+        Me.lblBorrowDate.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblBorrowDate.ForeColor = System.Drawing.Color.Black
+        Me.lblBorrowDate.Location = New System.Drawing.Point(57, 323)
+        Me.lblBorrowDate.Name = "lblBorrowDate"
+        Me.lblBorrowDate.Size = New System.Drawing.Size(98, 19)
+        Me.lblBorrowDate.TabIndex = 18
+        Me.lblBorrowDate.Text = "Set Borrow Date"
         '
-        'btnReturnBook
+        'lblDueDate
         '
-        Me.btnReturnBook.BorderRadius = 5
-        Me.btnReturnBook.CheckedState.Parent = Me.btnReturnBook
-        Me.btnReturnBook.CustomImages.Parent = Me.btnReturnBook
-        Me.btnReturnBook.FillColor = System.Drawing.Color.FromArgb(CType(CType(251, Byte), Integer), CType(CType(30, Byte), Integer), CType(CType(8, Byte), Integer))
-        Me.btnReturnBook.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.btnReturnBook.ForeColor = System.Drawing.Color.White
-        Me.btnReturnBook.HoverState.Parent = Me.btnReturnBook
-        Me.btnReturnBook.Location = New System.Drawing.Point(15, 450)
-        Me.btnReturnBook.Name = "btnReturnBook"
-        Me.btnReturnBook.ShadowDecoration.Parent = Me.btnReturnBook
-        Me.btnReturnBook.Size = New System.Drawing.Size(290, 40)
-        Me.btnReturnBook.TabIndex = 7
-        Me.btnReturnBook.Text = "Return Selected Book"
-        '
-        'lblTransGridHeader
-        '
-        Me.lblTransGridHeader.AutoSize = True
-        Me.lblTransGridHeader.Font = New System.Drawing.Font("Segoe UI Semibold", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.lblTransGridHeader.ForeColor = System.Drawing.Color.FromArgb(CType(CType(100, Byte), Integer), CType(CType(100, Byte), Integer), CType(CType(100, Byte), Integer))
-        Me.lblTransGridHeader.Location = New System.Drawing.Point(370, 48)
-        Me.lblTransGridHeader.Name = "lblTransGridHeader"
-        Me.lblTransGridHeader.Size = New System.Drawing.Size(235, 19)
-        Me.lblTransGridHeader.TabIndex = 3
-        Me.lblTransGridHeader.Text = "Current Borrow/Return Transactions"
-        '
-        'dgvTransactions
-        '
-        Me.dgvTransactions.AllowUserToAddRows = False
-        Me.dgvTransactions.AllowUserToDeleteRows = False
-        Me.dgvTransactions.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill
-        Me.dgvTransactions.BackgroundColor = System.Drawing.Color.White
-        Me.dgvTransactions.ForeColor = System.Drawing.Color.FromArgb(CType(CType(64, Byte), Integer), CType(CType(64, Byte), Integer), CType(CType(64, Byte), Integer))
-        Me.dgvTransactions.GridColor = System.Drawing.Color.FromArgb(CType(CType(230, Byte), Integer), CType(CType(230, Byte), Integer), CType(CType(230, Byte), Integer))
-        Me.dgvTransactions.BorderStyle = System.Windows.Forms.BorderStyle.None
-        Me.dgvTransactions.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        Me.dgvTransactions.Location = New System.Drawing.Point(370, 70)
-        Me.dgvTransactions.Name = "dgvTransactions"
-        Me.dgvTransactions.ReadOnly = True
-        Me.dgvTransactions.RowHeadersVisible = False
-        Me.dgvTransactions.EnableHeadersVisualStyles = False
-        Me.dgvTransactions.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None
-        Me.dgvTransactions.ColumnHeadersDefaultCellStyle.BackColor = System.Drawing.Color.FromArgb(CType(CType(27, Byte), Integer), CType(CType(58, Byte), Integer), CType(CType(160, Byte), Integer))
-        Me.dgvTransactions.ColumnHeadersDefaultCellStyle.ForeColor = System.Drawing.Color.White
-        Me.dgvTransactions.ColumnHeadersDefaultCellStyle.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.dgvTransactions.ColumnHeadersDefaultCellStyle.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        Me.dgvTransactions.DefaultCellStyle.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(8, Byte), Integer), CType(CType(102, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.dgvTransactions.DefaultCellStyle.SelectionForeColor = System.Drawing.Color.White
-        Me.dgvTransactions.DefaultCellStyle.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.dgvTransactions.DefaultCellStyle.Padding = New System.Windows.Forms.Padding(5, 0, 5, 0)
-        Me.dgvTransactions.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect
-        Me.dgvTransactions.Size = New System.Drawing.Size(570, 530)
-        Me.dgvTransactions.TabIndex = 2
-        '
-        'Guna2DragControl1
-        '
-        Me.Guna2DragControl1.TargetControl = Me.pnlHeader
+        Me.lblDueDate.BackColor = System.Drawing.Color.Transparent
+        Me.lblDueDate.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblDueDate.ForeColor = System.Drawing.Color.Black
+        Me.lblDueDate.Location = New System.Drawing.Point(57, 404)
+        Me.lblDueDate.Name = "lblDueDate"
+        Me.lblDueDate.Size = New System.Drawing.Size(79, 19)
+        Me.lblDueDate.TabIndex = 19
+        Me.lblDueDate.Text = "Set Due Date"
         '
         'frmDashboard
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 17.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(1200, 700)
-        Me.Controls.Add(Me.pnlMainContent)
+        Me.BackColor = System.Drawing.SystemColors.ButtonHighlight
+        Me.ClientSize = New System.Drawing.Size(1600, 881)
+        Me.Controls.Add(Me.pnlBorrowBooksPage)
+        Me.Controls.Add(Me.pnlMembersPage)
+        Me.Controls.Add(Me.pnlBooks)
         Me.Controls.Add(Me.pnlHeader)
+        Me.Controls.Add(Me.pnlRecentActivity)
+        Me.Controls.Add(Me.Guna2Separator1)
+        Me.Controls.Add(Me.Guna2HtmlLabel4)
+        Me.Controls.Add(Me.pnlBorrowedBooks)
+        Me.Controls.Add(Me.pnlMembers)
+        Me.Controls.Add(Me.pnlBooksCard)
+        Me.Controls.Add(Me.Guna2HtmlLabel1)
         Me.Controls.Add(Me.pnlSidebar)
+        Me.Controls.Add(Me.Guna2Separator3)
+        Me.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.ForeColor = System.Drawing.Color.Chartreuse
         Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None
+        Me.Margin = New System.Windows.Forms.Padding(4)
         Me.Name = "frmDashboard"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
-        Me.Text = "frmDashboard"
+        Me.Text = "s"
         Me.pnlSidebar.ResumeLayout(False)
         Me.pnlSidebar.PerformLayout()
         Me.pnlHeader.ResumeLayout(False)
         Me.pnlHeader.PerformLayout()
-        Me.pnlMainContent.ResumeLayout(False)
-        Me.pnlOverview.ResumeLayout(False)
-        Me.pnlOverview.PerformLayout()
-        Me.cardBooks.ResumeLayout(False)
-        Me.cardBooks.PerformLayout()
-        Me.cardStudents.ResumeLayout(False)
-        Me.cardStudents.PerformLayout()
-        Me.cardBorrows.ResumeLayout(False)
-        Me.cardBorrows.PerformLayout()
+        Me.pnlBooksCard.ResumeLayout(False)
+        Me.pnlBooksCard.PerformLayout()
+        Me.pnlMembers.ResumeLayout(False)
+        Me.pnlMembers.PerformLayout()
+        Me.pnlBorrowedBooks.ResumeLayout(False)
+        Me.pnlBorrowedBooks.PerformLayout()
+        Me.pnlRecentActivity.ResumeLayout(False)
+        CType(Me.dgvRecentActivity, System.ComponentModel.ISupportInitialize).EndInit()
         Me.pnlBooks.ResumeLayout(False)
         Me.pnlBooks.PerformLayout()
-        Me.pnlBooksForm.ResumeLayout(False)
-        Me.pnlBooksForm.PerformLayout()
         CType(Me.dgvBooks, System.ComponentModel.ISupportInitialize).EndInit()
-        Me.pnlStudents.ResumeLayout(False)
-        Me.pnlStudents.PerformLayout()
-        Me.pnlStudentsForm.ResumeLayout(False)
-        Me.pnlStudentsForm.PerformLayout()
-        CType(Me.dgvStudents, System.ComponentModel.ISupportInitialize).EndInit()
-        Me.pnlTransactions.ResumeLayout(False)
-        Me.pnlTransactions.PerformLayout()
-        Me.pnlTransactionsForm.ResumeLayout(False)
-        Me.pnlTransactionsForm.PerformLayout()
-        CType(Me.dgvTransactions, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.pnlMembersPage.ResumeLayout(False)
+        Me.pnlMembersPage.PerformLayout()
+        CType(Me.dgvMembers, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.pnlBorrowBooksPage.ResumeLayout(False)
+        Me.pnlBorrowBooksPage.PerformLayout()
+        CType(Me.dgvBorrowBooks, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
+        Me.PerformLayout()
+
+    End Sub
+    Friend WithEvents pnlSidebar As Guna.UI2.WinForms.Guna2Panel
+
+    Private Sub Label1_Click(sender As Object, e As EventArgs)
 
     End Sub
 
-    Friend WithEvents Guna2Elipse1 As Guna.UI2.WinForms.Guna2Elipse
-    Friend WithEvents pnlSidebar As Guna.UI2.WinForms.Guna2Panel
-    Friend WithEvents lblAppTitle As System.Windows.Forms.Label
-    Friend WithEvents btnMenuOverview As Guna.UI2.WinForms.Guna2Button
-    Friend WithEvents btnMenuBooks As Guna.UI2.WinForms.Guna2Button
-    Friend WithEvents btnMenuStudents As Guna.UI2.WinForms.Guna2Button
-    Friend WithEvents btnMenuTransactions As Guna.UI2.WinForms.Guna2Button
+    Private Sub pnlSidebar_Paint(sender As Object, e As PaintEventArgs) Handles pnlSidebar.Paint
+
+    End Sub
+
+    Friend WithEvents lblTitle As Guna.UI2.WinForms.Guna2HtmlLabel
     Friend WithEvents btnLogout As Guna.UI2.WinForms.Guna2Button
+    Friend WithEvents btnReports As Guna.UI2.WinForms.Guna2Button
+    Friend WithEvents btnReturnBooks As Guna.UI2.WinForms.Guna2Button
+    Friend WithEvents btnBorrowBooks As Guna.UI2.WinForms.Guna2Button
+    Friend WithEvents btnMembers As Guna.UI2.WinForms.Guna2Button
+    Friend WithEvents btnBooks As Guna.UI2.WinForms.Guna2Button
+    Friend WithEvents btnDashboard As Guna.UI2.WinForms.Guna2Button
+
+    Private Sub Dashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
+
+    End Sub
+
     Friend WithEvents pnlHeader As Guna.UI2.WinForms.Guna2Panel
-    Friend WithEvents lblWelcome As System.Windows.Forms.Label
-    Friend WithEvents ctrlClose As Guna.UI2.WinForms.Guna2ControlBox
-    Friend WithEvents ctrlMinimize As Guna.UI2.WinForms.Guna2ControlBox
-    Friend WithEvents pnlMainContent As System.Windows.Forms.Panel
 
-    ' Overview Panels
-    Friend WithEvents pnlOverview As System.Windows.Forms.Panel
-    Friend WithEvents lblOverviewTitle As System.Windows.Forms.Label
-    Friend WithEvents cardBooks As Guna.UI2.WinForms.Guna2Panel
-    Friend WithEvents lblCardBooksTitle As System.Windows.Forms.Label
-    Friend WithEvents lblTotalBooksCount As System.Windows.Forms.Label
-    Friend WithEvents cardStudents As Guna.UI2.WinForms.Guna2Panel
-    Friend WithEvents lblCardStudentsTitle As System.Windows.Forms.Label
-    Friend WithEvents lblTotalStudentsCount As System.Windows.Forms.Label
-    Friend WithEvents cardBorrows As Guna.UI2.WinForms.Guna2Panel
-    Friend WithEvents lblCardBorrowsTitle As System.Windows.Forms.Label
-    Friend WithEvents lblActiveBorrowsCount As System.Windows.Forms.Label
 
-    ' Books Panels
-    Friend WithEvents pnlBooks As System.Windows.Forms.Panel
-    Friend WithEvents lblBooksTitle As System.Windows.Forms.Label
-    Friend WithEvents pnlBooksForm As System.Windows.Forms.Panel
-    Friend WithEvents lblBookISBN As System.Windows.Forms.Label
-    Friend WithEvents txtBookISBN As Guna.UI2.WinForms.Guna2TextBox
-    Friend WithEvents lblBookTitle As System.Windows.Forms.Label
+
+
+
+    Friend WithEvents lblWelcome As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents Guna2HtmlLabel1 As Guna.UI2.WinForms.Guna2HtmlLabel
+
+    Private Sub Guna2HtmlLabel1_Click(sender As Object, e As EventArgs) Handles Guna2HtmlLabel1.Click
+
+    End Sub
+
+    Friend WithEvents pnlBooksCard As Guna.UI2.WinForms.Guna2Panel
+    Friend WithEvents lblBooksTitle As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents lblTotalBooksCount As Guna.UI2.WinForms.Guna2HtmlLabel
+
+    Private Sub Guna2HtmlLabel2_Click(sender As Object, e As EventArgs) Handles lblTotalBooksCount.Click
+
+    End Sub
+
+    Friend WithEvents pnlMembers As Guna.UI2.WinForms.Guna2Panel
+    Friend WithEvents Guna2HtmlLabel2 As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents lblTotalMembersCount As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents pnlBorrowedBooks As Guna.UI2.WinForms.Guna2Panel
+    Friend WithEvents Guna2HtmlLabel3 As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents lblBorrowedBooksCount As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents Guna2HtmlLabel4 As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents Guna2Separator1 As Guna.UI2.WinForms.Guna2Separator
+    Friend WithEvents pnlRecentActivity As Guna.UI2.WinForms.Guna2Panel
+    Friend WithEvents dgvRecentActivity As Guna.UI2.WinForms.Guna2DataGridView
+    Friend WithEvents pnlBooks As Guna.UI2.WinForms.Guna2Panel
+    Friend WithEvents Guna2HtmlLabel5 As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents txtAuthor As Guna.UI2.WinForms.Guna2TextBox
+    Friend WithEvents txtEdition As Guna.UI2.WinForms.Guna2TextBox
+    Friend WithEvents txtCopyright As Guna.UI2.WinForms.Guna2TextBox
     Friend WithEvents txtBookTitle As Guna.UI2.WinForms.Guna2TextBox
-    Friend WithEvents lblBookAuthor As System.Windows.Forms.Label
-    Friend WithEvents txtBookAuthor As Guna.UI2.WinForms.Guna2TextBox
-    Friend WithEvents lblBookCategory As System.Windows.Forms.Label
-    Friend WithEvents cmbBookCategory As System.Windows.Forms.ComboBox
-    Friend WithEvents lblBookPublisher As System.Windows.Forms.Label
-    Friend WithEvents txtBookPublisher As Guna.UI2.WinForms.Guna2TextBox
-    Friend WithEvents lblBookYear As System.Windows.Forms.Label
-    Friend WithEvents txtBookYear As Guna.UI2.WinForms.Guna2TextBox
+    Friend WithEvents dgvBooks As Guna.UI2.WinForms.Guna2DataGridView
     Friend WithEvents btnAddBook As Guna.UI2.WinForms.Guna2Button
-    Friend WithEvents dgvBooks As System.Windows.Forms.DataGridView
-
-    ' Students Panels
-    Friend WithEvents pnlStudents As System.Windows.Forms.Panel
-    Friend WithEvents lblStudentsTitle As System.Windows.Forms.Label
-    Friend WithEvents pnlStudentsForm As System.Windows.Forms.Panel
-    Friend WithEvents lblStudentNo As System.Windows.Forms.Label
-    Friend WithEvents txtStudentNo As Guna.UI2.WinForms.Guna2TextBox
-    Friend WithEvents lblStudentFirstName As System.Windows.Forms.Label
-    Friend WithEvents txtStudentFirstName As Guna.UI2.WinForms.Guna2TextBox
-    Friend WithEvents lblStudentLastName As System.Windows.Forms.Label
-    Friend WithEvents txtStudentLastName As Guna.UI2.WinForms.Guna2TextBox
-    Friend WithEvents lblStudentEmail As System.Windows.Forms.Label
-    Friend WithEvents txtStudentEmail As Guna.UI2.WinForms.Guna2TextBox
-    Friend WithEvents lblStudentContact As System.Windows.Forms.Label
-    Friend WithEvents txtStudentContact As Guna.UI2.WinForms.Guna2TextBox
-    Friend WithEvents lblStudentCourse As System.Windows.Forms.Label
-    Friend WithEvents txtStudentCourse As Guna.UI2.WinForms.Guna2TextBox
-    Friend WithEvents btnAddStudent As Guna.UI2.WinForms.Guna2Button
-    Friend WithEvents dgvStudents As System.Windows.Forms.DataGridView
-
-    ' Transactions Panels
-    Friend WithEvents pnlTransactions As System.Windows.Forms.Panel
-    Friend WithEvents lblTransactionsTitle As System.Windows.Forms.Label
-    Friend WithEvents pnlTransactionsForm As System.Windows.Forms.Panel
-    Friend WithEvents lblSelectStudent As System.Windows.Forms.Label
-    Friend WithEvents cmbSelectStudent As System.Windows.Forms.ComboBox
-    Friend WithEvents lblSelectBookCopy As System.Windows.Forms.Label
-    Friend WithEvents cmbSelectBookCopy As System.Windows.Forms.ComboBox
-    Friend WithEvents lblDueDate As System.Windows.Forms.Label
+    Friend WithEvents Guna2Separator2 As Guna.UI2.WinForms.Guna2Separator
+    Friend WithEvents Guna2HtmlLabel7 As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents Guna2HtmlLabel6 As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents txtCourseCode As Guna.UI2.WinForms.Guna2TextBox
+    Friend WithEvents txtBookBarcode As Guna.UI2.WinForms.Guna2TextBox
+    Friend WithEvents txtCopies As Guna.UI2.WinForms.Guna2TextBox
+    Friend WithEvents colDate As DataGridViewTextBoxColumn
+    Friend WithEvents colStudentName As DataGridViewTextBoxColumn
+    Friend WithEvents colActivityBookTitle As DataGridViewTextBoxColumn
+    Friend WithEvents colTransactionBarcode As DataGridViewTextBoxColumn
+    Friend WithEvents colAction As DataGridViewTextBoxColumn
+    Friend WithEvents btnDeleteBook As Guna.UI2.WinForms.Guna2Button
+    Friend WithEvents btnUpdateBook As Guna.UI2.WinForms.Guna2Button
+    Friend WithEvents Guna2Panel3 As Guna.UI2.WinForms.Guna2Panel
+    Friend WithEvents colBookID As DataGridViewTextBoxColumn
+    Friend WithEvents colTitle As DataGridViewTextBoxColumn
+    Friend WithEvents colCopyright As DataGridViewTextBoxColumn
+    Friend WithEvents colEdition As DataGridViewTextBoxColumn
+    Friend WithEvents colAuthor As DataGridViewTextBoxColumn
+    Friend WithEvents colCourseCode As DataGridViewTextBoxColumn
+    Friend WithEvents colBookBarcode As DataGridViewTextBoxColumn
+    Friend WithEvents colCopies As DataGridViewTextBoxColumn
+    Friend WithEvents colBookStatus As DataGridViewTextBoxColumn
+    Friend WithEvents Guna2Separator3 As Guna.UI2.WinForms.Guna2Separator
+    Friend WithEvents pnlMembersPage As Guna.UI2.WinForms.Guna2Panel
+    Friend WithEvents dgvMembers As Guna.UI2.WinForms.Guna2DataGridView
+    Friend WithEvents colMemberStudentID As DataGridViewTextBoxColumn
+    Friend WithEvents colMemberName As DataGridViewTextBoxColumn
+    Friend WithEvents colMemberCourse As DataGridViewTextBoxColumn
+    Friend WithEvents colMemberYear As DataGridViewTextBoxColumn
+    Friend WithEvents colMemberContact As DataGridViewTextBoxColumn
+    Friend WithEvents Guna2Panel2 As Guna.UI2.WinForms.Guna2Panel
+    Friend WithEvents btnDeleteMember As Guna.UI2.WinForms.Guna2Button
+    Friend WithEvents btnUpdateMember As Guna.UI2.WinForms.Guna2Button
+    Friend WithEvents txtContactNo As Guna.UI2.WinForms.Guna2TextBox
+    Friend WithEvents Guna2HtmlLabel8 As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents Guna2HtmlLabel9 As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents Guna2Separator4 As Guna.UI2.WinForms.Guna2Separator
+    Friend WithEvents btnAddMember As Guna.UI2.WinForms.Guna2Button
+    Friend WithEvents txtYearLevel As Guna.UI2.WinForms.Guna2TextBox
+    Friend WithEvents txtCourse As Guna.UI2.WinForms.Guna2TextBox
+    Friend WithEvents txtFullName As Guna.UI2.WinForms.Guna2TextBox
+    Friend WithEvents txtStudentID As Guna.UI2.WinForms.Guna2TextBox
+    Friend WithEvents Guna2HtmlLabel10 As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents pnlBorrowBooksPage As Guna.UI2.WinForms.Guna2Panel
+    Friend WithEvents dgvBorrowBooks As Guna.UI2.WinForms.Guna2DataGridView
+    Friend WithEvents colBorrowStudentID As DataGridViewTextBoxColumn
+    Friend WithEvents colBorrowStudentName As DataGridViewTextBoxColumn
+    Friend WithEvents colBorrowBookTitle As DataGridViewTextBoxColumn
+    Friend WithEvents colBorrowBarcode As DataGridViewTextBoxColumn
+    Friend WithEvents colBorrowDate As DataGridViewTextBoxColumn
+    Friend WithEvents colBorrowDueDate As DataGridViewTextBoxColumn
+    Friend WithEvents colBorrowStatus As DataGridViewTextBoxColumn
+    Friend WithEvents Guna2Panel4 As Guna.UI2.WinForms.Guna2Panel
+    Friend WithEvents Guna2HtmlLabel11 As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents Guna2HtmlLabel12 As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents Guna2Separator5 As Guna.UI2.WinForms.Guna2Separator
+    Friend WithEvents btnBorrowBook As Guna.UI2.WinForms.Guna2Button
+    Friend WithEvents txtBorrowBarcode As Guna.UI2.WinForms.Guna2TextBox
+    Friend WithEvents txtBorrowStudentID As Guna.UI2.WinForms.Guna2TextBox
+    Friend WithEvents Guna2HtmlLabel13 As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents lblDueDate As Guna.UI2.WinForms.Guna2HtmlLabel
+    Friend WithEvents lblBorrowDate As Guna.UI2.WinForms.Guna2HtmlLabel
     Friend WithEvents dtpDueDate As Guna.UI2.WinForms.Guna2DateTimePicker
-    Friend WithEvents btnIssueBook As Guna.UI2.WinForms.Guna2Button
-    Friend WithEvents btnReturnBook As Guna.UI2.WinForms.Guna2Button
-    Friend WithEvents lblTransGridHeader As System.Windows.Forms.Label
-    Friend WithEvents dgvTransactions As System.Windows.Forms.DataGridView
-    Friend WithEvents Guna2AnimateWindow1 As Guna.UI2.WinForms.Guna2AnimateWindow
-    Friend WithEvents Guna2DragControl1 As Guna.UI2.WinForms.Guna2DragControl
+    Friend WithEvents dtpBorrowDate As Guna.UI2.WinForms.Guna2DateTimePicker
 End Class

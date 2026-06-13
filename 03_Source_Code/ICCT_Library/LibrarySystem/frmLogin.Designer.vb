@@ -63,7 +63,6 @@ Partial Class frmLogin
         Me.Guna2Panel1.Dock = System.Windows.Forms.DockStyle.Bottom
         Me.Guna2Panel1.Location = New System.Drawing.Point(0, 469)
         Me.Guna2Panel1.Name = "Guna2Panel1"
-        Me.Guna2Panel1.ShadowDecoration.Parent = Me.Guna2Panel1
         Me.Guna2Panel1.Size = New System.Drawing.Size(839, 31)
         Me.Guna2Panel1.TabIndex = 1
         '
@@ -74,7 +73,6 @@ Partial Class frmLogin
         Me.Guna2Panel2.FillColor = System.Drawing.Color.FromArgb(CType(CType(251, Byte), Integer), CType(CType(30, Byte), Integer), CType(CType(8, Byte), Integer))
         Me.Guna2Panel2.Location = New System.Drawing.Point(0, 438)
         Me.Guna2Panel2.Name = "Guna2Panel2"
-        Me.Guna2Panel2.ShadowDecoration.Parent = Me.Guna2Panel2
         Me.Guna2Panel2.Size = New System.Drawing.Size(839, 31)
         Me.Guna2Panel2.TabIndex = 2
         '
@@ -96,40 +94,39 @@ Partial Class frmLogin
         Me.Guna2Panel3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
         Me.Guna2Panel3.Location = New System.Drawing.Point(14, 12)
         Me.Guna2Panel3.Name = "Guna2Panel3"
-        Me.Guna2Panel3.ShadowDecoration.Parent = Me.Guna2Panel3
         Me.Guna2Panel3.Size = New System.Drawing.Size(165, 119)
         Me.Guna2Panel3.TabIndex = 0
         '
         'Label1
         '
         Me.Label1.AutoSize = True
-        Me.Label1.Font = New System.Drawing.Font("Josefin Sans", 26.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 26.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label1.ForeColor = System.Drawing.SystemColors.ControlLightLight
         Me.Label1.Location = New System.Drawing.Point(18, 184)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(104, 54)
+        Me.Label1.Size = New System.Drawing.Size(101, 39)
         Me.Label1.TabIndex = 4
         Me.Label1.Text = "ICCT"
         '
         'Label2
         '
         Me.Label2.AutoSize = True
-        Me.Label2.Font = New System.Drawing.Font("Josefin Sans", 26.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label2.Font = New System.Drawing.Font("Microsoft Sans Serif", 26.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label2.ForeColor = System.Drawing.SystemColors.ControlLightLight
         Me.Label2.Location = New System.Drawing.Point(18, 238)
         Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(175, 54)
+        Me.Label2.Size = New System.Drawing.Size(171, 39)
         Me.Label2.TabIndex = 5
         Me.Label2.Text = "LIBRARY"
         '
         'Label3
         '
         Me.Label3.AutoSize = True
-        Me.Label3.Font = New System.Drawing.Font("Josefin Sans", 26.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label3.Font = New System.Drawing.Font("Microsoft Sans Serif", 26.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label3.ForeColor = System.Drawing.SystemColors.ControlLightLight
         Me.Label3.Location = New System.Drawing.Point(17, 292)
         Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(290, 54)
+        Me.Label3.Size = New System.Drawing.Size(275, 39)
         Me.Label3.TabIndex = 6
         Me.Label3.Text = "MANAGEMENT"
         '
@@ -144,7 +141,6 @@ Partial Class frmLogin
         Me.Guna2Panel4.Controls.Add(Me.Guna2GradientPanel1)
         Me.Guna2Panel4.Location = New System.Drawing.Point(301, 39)
         Me.Guna2Panel4.Name = "Guna2Panel4"
-        Me.Guna2Panel4.ShadowDecoration.Parent = Me.Guna2Panel4
         Me.Guna2Panel4.Size = New System.Drawing.Size(526, 393)
         Me.Guna2Panel4.TabIndex = 7
         '
@@ -153,15 +149,11 @@ Partial Class frmLogin
         Me.btnLogin.Animated = True
         Me.btnLogin.AutoRoundedCorners = True
         Me.btnLogin.BorderRadius = 21
-        Me.btnLogin.CheckedState.Parent = Me.btnLogin
-        Me.btnLogin.CustomImages.Parent = Me.btnLogin
         Me.btnLogin.FillColor2 = System.Drawing.Color.FromArgb(CType(CType(27, Byte), Integer), CType(CType(58, Byte), Integer), CType(CType(160, Byte), Integer))
         Me.btnLogin.Font = New System.Drawing.Font("Segoe UI", 9.0!)
         Me.btnLogin.ForeColor = System.Drawing.Color.White
-        Me.btnLogin.HoverState.Parent = Me.btnLogin
         Me.btnLogin.Location = New System.Drawing.Point(186, 310)
         Me.btnLogin.Name = "btnLogin"
-        Me.btnLogin.ShadowDecoration.Parent = Me.btnLogin
         Me.btnLogin.Size = New System.Drawing.Size(175, 45)
         Me.btnLogin.TabIndex = 6
         Me.btnLogin.Text = "Login"
@@ -186,13 +178,11 @@ Partial Class frmLogin
         Me.txtPassword.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
         Me.txtPassword.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
         Me.txtPassword.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
-        Me.txtPassword.DisabledState.Parent = Me.txtPassword
         Me.txtPassword.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
         Me.txtPassword.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.txtPassword.FocusedState.Parent = Me.txtPassword
+        Me.txtPassword.Font = New System.Drawing.Font("Segoe UI", 9.0!)
         Me.txtPassword.ForeColor = System.Drawing.SystemColors.ActiveCaptionText
         Me.txtPassword.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.txtPassword.HoverState.Parent = Me.txtPassword
         Me.txtPassword.IconLeft = Global.LibrarySystem.My.Resources.Resources.icons8_password_24
         Me.txtPassword.Location = New System.Drawing.Point(130, 226)
         Me.txtPassword.Name = "txtPassword"
@@ -200,7 +190,6 @@ Partial Class frmLogin
         Me.txtPassword.PlaceholderForeColor = System.Drawing.SystemColors.ActiveCaptionText
         Me.txtPassword.PlaceholderText = "Password"
         Me.txtPassword.SelectedText = ""
-        Me.txtPassword.ShadowDecoration.Parent = Me.txtPassword
         Me.txtPassword.Size = New System.Drawing.Size(273, 36)
         Me.txtPassword.TabIndex = 3
         '
@@ -214,31 +203,27 @@ Partial Class frmLogin
         Me.txtUsername.DisabledState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer), CType(CType(208, Byte), Integer))
         Me.txtUsername.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer), CType(CType(226, Byte), Integer))
         Me.txtUsername.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
-        Me.txtUsername.DisabledState.Parent = Me.txtUsername
         Me.txtUsername.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
         Me.txtUsername.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.txtUsername.FocusedState.Parent = Me.txtUsername
+        Me.txtUsername.Font = New System.Drawing.Font("Segoe UI", 9.0!)
         Me.txtUsername.ForeColor = System.Drawing.SystemColors.ActiveCaptionText
         Me.txtUsername.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.txtUsername.HoverState.Parent = Me.txtUsername
         Me.txtUsername.IconLeft = Global.LibrarySystem.My.Resources.Resources.icons8_user_32
         Me.txtUsername.Location = New System.Drawing.Point(130, 172)
         Me.txtUsername.Name = "txtUsername"
-        Me.txtUsername.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
         Me.txtUsername.PlaceholderForeColor = System.Drawing.SystemColors.ActiveCaptionText
         Me.txtUsername.PlaceholderText = "Username"
         Me.txtUsername.SelectedText = ""
-        Me.txtUsername.ShadowDecoration.Parent = Me.txtUsername
         Me.txtUsername.Size = New System.Drawing.Size(273, 36)
         Me.txtUsername.TabIndex = 2
         '
         'Label4
         '
         Me.Label4.AutoSize = True
-        Me.Label4.Font = New System.Drawing.Font("Josefin Sans SemiBold", 24.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label4.Font = New System.Drawing.Font("Microsoft Sans Serif", 24.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label4.Location = New System.Drawing.Point(177, 93)
         Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(184, 50)
+        Me.Label4.Size = New System.Drawing.Size(182, 37)
         Me.Label4.TabIndex = 1
         Me.Label4.Text = "User Login"
         '
@@ -249,7 +234,6 @@ Partial Class frmLogin
         Me.Guna2GradientPanel1.FillColor2 = System.Drawing.Color.FromArgb(CType(CType(250, Byte), Integer), CType(CType(240, Byte), Integer), CType(CType(27, Byte), Integer))
         Me.Guna2GradientPanel1.Location = New System.Drawing.Point(0, 0)
         Me.Guna2GradientPanel1.Name = "Guna2GradientPanel1"
-        Me.Guna2GradientPanel1.ShadowDecoration.Parent = Me.Guna2GradientPanel1
         Me.Guna2GradientPanel1.Size = New System.Drawing.Size(526, 66)
         Me.Guna2GradientPanel1.TabIndex = 0
         '
@@ -267,7 +251,6 @@ Partial Class frmLogin
         Me.Guna2Panel5.FillColor = System.Drawing.Color.FromArgb(CType(CType(8, Byte), Integer), CType(CType(102, Byte), Integer), CType(CType(255, Byte), Integer))
         Me.Guna2Panel5.Location = New System.Drawing.Point(0, 0)
         Me.Guna2Panel5.Name = "Guna2Panel5"
-        Me.Guna2Panel5.ShadowDecoration.Parent = Me.Guna2Panel5
         Me.Guna2Panel5.Size = New System.Drawing.Size(839, 33)
         Me.Guna2Panel5.TabIndex = 8
         '
@@ -278,11 +261,9 @@ Partial Class frmLogin
         Me.Guna2ControlBox2.BackColor = System.Drawing.Color.Transparent
         Me.Guna2ControlBox2.ControlBoxType = Guna.UI2.WinForms.Enums.ControlBoxType.MinimizeBox
         Me.Guna2ControlBox2.FillColor = System.Drawing.Color.FromArgb(CType(CType(8, Byte), Integer), CType(CType(102, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.Guna2ControlBox2.HoverState.Parent = Me.Guna2ControlBox2
         Me.Guna2ControlBox2.IconColor = System.Drawing.Color.White
         Me.Guna2ControlBox2.Location = New System.Drawing.Point(772, 3)
         Me.Guna2ControlBox2.Name = "Guna2ControlBox2"
-        Me.Guna2ControlBox2.ShadowDecoration.Parent = Me.Guna2ControlBox2
         Me.Guna2ControlBox2.Size = New System.Drawing.Size(31, 27)
         Me.Guna2ControlBox2.TabIndex = 1
         '
@@ -292,17 +273,17 @@ Partial Class frmLogin
         Me.Guna2ControlBox1.Animated = True
         Me.Guna2ControlBox1.BackColor = System.Drawing.Color.Transparent
         Me.Guna2ControlBox1.FillColor = System.Drawing.Color.FromArgb(CType(CType(8, Byte), Integer), CType(CType(102, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.Guna2ControlBox1.HoverState.Parent = Me.Guna2ControlBox1
         Me.Guna2ControlBox1.IconColor = System.Drawing.Color.White
         Me.Guna2ControlBox1.Location = New System.Drawing.Point(805, 3)
         Me.Guna2ControlBox1.Name = "Guna2ControlBox1"
-        Me.Guna2ControlBox1.ShadowDecoration.Parent = Me.Guna2ControlBox1
         Me.Guna2ControlBox1.Size = New System.Drawing.Size(31, 27)
         Me.Guna2ControlBox1.TabIndex = 0
         '
         'Guna2DragControl1
         '
+        Me.Guna2DragControl1.DockIndicatorTransparencyValue = 0.6R
         Me.Guna2DragControl1.TargetControl = Me.Guna2Panel5
+        Me.Guna2DragControl1.UseTransparentDrag = True
         '
         'frmLogin
         '
